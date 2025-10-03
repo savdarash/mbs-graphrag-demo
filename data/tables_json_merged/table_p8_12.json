@@ -1,0 +1,29 @@
+[
+  {
+    "Item": "93645",
+    "Name": "Administer Covid Vaccine-Business hours",
+    "Cost": "$41.50",
+    "Description / recommended frequency": "Professional attendance by a general practitioner for the  purpose of assessing a patient’s suitability for a COVID-19  vaccine.",
+    "table_title": "Covid vaccination item numbers",
+    "page": 8,
+    "table_index": 12
+  },
+  {
+    "Item": "93654",
+    "Name": "Administer Covid Vaccine -After hours",
+    "Cost": "$54.90",
+    "Description / recommended frequency": "Professional attendance by a general practitioner for the  purpose of assessing a patient’s suitability for a COVID-19  vaccine.",
+    "table_title": "Covid vaccination item numbers",
+    "page": 8,
+    "table_index": 12
+  },
+  {
+    "Item": "10660",
+    "Name": "Covid vaccine suitability assessment",
+    "Cost": "$42.80",
+    "Description / recommended frequency": "Profession attendance lasting more than 10 minutes in  duration, to provide in-depth clinical advice on the individual  risks and benefits associated with receiving a COVID-19  vaccine.",
+    "table_title": "Covid vaccination item numbers",
+    "page": 8,
+    "table_index": 12
+  }
+]

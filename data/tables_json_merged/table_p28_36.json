@@ -1,0 +1,56 @@
+[
+  {
+    "Item": "735",
+    "Name": "Organise and coordinate a case  conference",
+    "Cost": "$80.55",
+    "Description / recommended frequency": ">15 -<20 minutes. GP organise and coordinates case  conference with at least 2 other members, each of whom  provide a different kind of care or service to the patient and is  not a family carer of the patient, and 1 of whom may be another  medical practitioner in RACF or community, or on discharge.  For patients with a chronic or terminal condition and complex,  multidisciplinary care needs.  $80.55",
+    "table_title": "GP multidisciplinary care conferences",
+    "page": 28,
+    "table_index": 36
+  },
+  {
+    "Item": "739",
+    "Name": "Organise and coordinate a case  conference",
+    "Cost": "$137.65",
+    "Description / recommended frequency": ">20 - <40 minutes. GP organise and coordinates case  conference in RACF or community, or on discharge. For  patients with a chronic or terminal condition and complex,  multidisciplinary care needs.   $137.65",
+    "table_title": "GP multidisciplinary care conferences",
+    "page": 28,
+    "table_index": 36
+  },
+  {
+    "Item": "743",
+    "Name": "Organise and coordinate a case  conference",
+    "Cost": "$229.65",
+    "Description / recommended frequency": "> 40 minutes. GP organise and coordinates case conference in  RACF or community, or on discharge. For patients with a  chronic or terminal condition and complex, multidisciplinary  care needs.    $229.65",
+    "table_title": "GP multidisciplinary care conferences",
+    "page": 28,
+    "table_index": 36
+  },
+  {
+    "Item": "747",
+    "Name": "Participate in a case conference",
+    "Cost": "$59.20",
+    "Description / recommended frequency": ">15 - <20 minutes. GP participates in a case conference in  RACF or community or on discharge. For patients with a  chronic or terminal condition and complex, multidisciplinary  care needs.   $59.20",
+    "table_title": "GP multidisciplinary care conferences",
+    "page": 28,
+    "table_index": 36
+  },
+  {
+    "Item": "750",
+    "Name": "Participate in a case conference",
+    "Cost": "$101.45",
+    "Description / recommended frequency": ">30 - <40 minutes. GP participates in a case conference in  RACF or community or on discharge. For patients with a  chronic or terminal condition complex, and multidisciplinary  care needs.   $101.45",
+    "table_title": "GP multidisciplinary care conferences",
+    "page": 28,
+    "table_index": 36
+  },
+  {
+    "Item": "758",
+    "Name": "Participate in a case conference",
+    "Cost": "$168.80",
+    "Description / recommended frequency": ">40 minutes. GP participates in a case conference in RACF or  community or on discharge. For patients with a chronic or  terminal condition and complex, multidisciplinary care needs.   $168.80",
+    "table_title": "GP multidisciplinary care conferences",
+    "page": 28,
+    "table_index": 36
+  }
+]

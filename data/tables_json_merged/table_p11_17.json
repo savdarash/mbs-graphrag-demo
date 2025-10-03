@@ -1,0 +1,38 @@
+[
+  {
+    "Item": "75882",
+    "Name": "Bulk Billing Item  MMM3 and 4  MyMedicare",
+    "Cost": "$34.50",
+    "Description / recommended frequency": "MyMedicare service is provided to MyMedicare enrolled patients. For  patients U16 years or a concessional beneficiary for services provided  where not admitted to hospital and service is bulk billed. This item can  be claimed with level C, D, and E telehealth general attendance items,  and level C and D telephone general attendance items, where the  patient is registered with MyMedicare.   *This is a general overview, please click on the link to assess eligibility.",
+    "table_title": "Bulk billing items",
+    "page": 11,
+    "table_index": 17
+  },
+  {
+    "Item": "75883",
+    "Name": "Bulk Billing Item  MMM5  MyMedicare",
+    "Cost": "$36.65",
+    "Description / recommended frequency": "MyMedicare service is provided. For patients U16 years or a  concessional beneficiary for services provided where not admitted to  hospital and service is bulk billed. This item can be claimed with level C,  D, and E telehealth general attendance items, and level C and D  telephone general attendance items, where the patient is registered with  MyMedicare.   *This is a general overview, please click on the link to assess eligibility.",
+    "table_title": "Bulk billing items",
+    "page": 11,
+    "table_index": 17
+  },
+  {
+    "Item": "75884",
+    "Name": "Bulk Billing Item  MMM6  MyMedicare",
+    "Cost": "$38.70",
+    "Description / recommended frequency": "MyMedicare service is provided, if: (a) the attendance service is provided  to a patient: (i) who is enrolled in MyMedicare at the general practice  through which the attendance service is provided; and (ii) who is under the  age of 16 or who is a concessional beneficiary; and (b) the patient is not an  admitted patient of a hospital; and (c) the attendance service is bulk-billed.  This item can be claimed with level C, D, and E telehealth general  attendance items, and level C and D telephone general attendance items,  where the patient is registered with MyMedicare.   *This is a general overview, please click on the link to assess eligibility.",
+    "table_title": "Bulk billing items",
+    "page": 11,
+    "table_index": 17
+  },
+  {
+    "Item": "75885",
+    "Name": "Bulk Billing Item  MMM7  MyMedicare",
+    "Cost": "$41.10",
+    "Description / recommended frequency": "Professional attendance at which a MyMedicare service is provided,  practice location in a Modified Monash 7 area; other than an attendance  service associated with a service to which item 10990, 10991, 10992,  75855, 75856, 75857, 75858, 75870, 75871, 75872, 75873, 75874, 75875,  75876, 75880, 75881, 75882, 75883 or 75884 applies. This item can be  claimed with level C, D, and E telehealth general attendance items, and  level C and D telephone general attendance items, where the patient is  registered with MyMedicare.   *This is a general overview, please click on the link to assess eligibility.",
+    "table_title": "Bulk billing items",
+    "page": 11,
+    "table_index": 17
+  }
+]

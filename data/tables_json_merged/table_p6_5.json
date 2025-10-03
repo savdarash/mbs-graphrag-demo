@@ -1,0 +1,38 @@
+[
+  {
+    "Item": "5028",
+    "Name": "After hours RACH Visit - Level B",
+    "Cost": "$109.05",
+    "Description / recommended frequency": "Professional attendance by a general practitioner on care  recipients in a residential aged care facility, lasting at least 6  minutes and less than 20 minutes.",
+    "table_title": "Residential aged care after hours",
+    "page": 6,
+    "table_index": 5
+  },
+  {
+    "Item": "5049",
+    "Name": "After hours RACH Visit - Level C",
+    "Cost": "$148.95",
+    "Description / recommended frequency": "Professional attendance by a general practitioner on care  recipients in a residential aged care facility, lasting at least 20  minutes and less than 40 minutes.",
+    "table_title": "Residential aged care after hours",
+    "page": 6,
+    "table_index": 5
+  },
+  {
+    "Item": "5067",
+    "Name": "After hours RACH Visit - Level D",
+    "Cost": "$187.45",
+    "Description / recommended frequency": "Professional attendance by a general practitioner on care  recipients in a residential aged care facility, lasting at least 40  minutes and less than 60 minutes.",
+    "table_title": "Residential aged care after hours",
+    "page": 6,
+    "table_index": 5
+  },
+  {
+    "Item": "5077",
+    "Name": "After hours RACH Visit - Level E  ",
+    "Cost": "$281.20",
+    "Description / recommended frequency": "Professional attendance by a general practitioner on care  recipients in a residential aged care facility, lasting at least 60  minutes.",
+    "table_title": "Residential aged care after hours",
+    "page": 6,
+    "table_index": 5
+  }
+]

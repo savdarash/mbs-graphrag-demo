@@ -1,0 +1,20 @@
+[
+  {
+    "Item": "91190",
+    "Name": "Long   25-44 minutes",
+    "Benefit": "$58.50",
+    "Description / recommended frequency": "Phone attendance by a participating nurse practitioner lasting at least  20 minutes if the attendance includes any of the following that are  clinically relevant:  a)  taking a detailed history;  b)  arranging any necessary investigation;  c)  implementing a management plan;  d)  providing appropriate preventive health care.",
+    "table_title": "Nurse practitioner - MBS item numbers-Telephone",
+    "page": 62,
+    "table_index": 64
+  },
+  {
+    "Item": "91191",
+    "Name": "Prolonged   >45 minutes",
+    "Benefit": "$86.80",
+    "Description / recommended frequency": "Phone attendance by a participating nurse practitioner lasting at least  40 minutes if the attendance includes any of the following that are  clinically relevant:  a)  taking an extensive history;  b)  arranging any necessary investigation;  c)  implementing a management plan;  d)  providing appropriate preventive health care.",
+    "table_title": "Nurse practitioner - MBS item numbers-Telephone",
+    "page": 62,
+    "table_index": 64
+  }
+]

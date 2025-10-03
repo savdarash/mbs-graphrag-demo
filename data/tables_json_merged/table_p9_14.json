@@ -1,0 +1,65 @@
+[
+  {
+    "Item": "47354",
+    "Name": "Treatment of fracture",
+    "Cost": "$164.15",
+    "Description / recommended frequency": "Fracture Scaphoid by cast immobilisation",
+    "table_title": "Treatment of fractures",
+    "page": 9,
+    "table_index": 14
+  },
+  {
+    "Item": "47361",
+    "Name": "Treatment of fracture",
+    "Cost": "$127.65",
+    "Description / recommended frequency": "Distal end or radius or ulna (or both) by cast immobilisation",
+    "table_title": "Treatment of fractures",
+    "page": 9,
+    "table_index": 14
+  },
+  {
+    "Item": "47462",
+    "Name": "Treatment of fracture",
+    "Cost": "$109.30",
+    "Description / recommended frequency": "Clavicle, treatment of",
+    "table_title": "Treatment of fractures",
+    "page": 9,
+    "table_index": 14
+  },
+  {
+    "Item": "47471",
+    "Name": "Treatment of fracture",
+    "Cost": "$41.65",
+    "Description / recommended frequency": "Ribs one or more",
+    "table_title": "Treatment of fractures",
+    "page": 9,
+    "table_index": 14
+  },
+  {
+    "Item": "47561",
+    "Name": "Treatment of fracture",
+    "Cost": "$264.35",
+    "Description / recommended frequency": "Tibia Shaft of",
+    "table_title": "Treatment of fractures",
+    "page": 9,
+    "table_index": 14
+  },
+  {
+    "Item": "47546",
+    "Name": "Treatment of fracture",
+    "Cost": "$328.10",
+    "Description / recommended frequency": "Tibia Plateau medial or lateral",
+    "table_title": "Treatment of fractures",
+    "page": 9,
+    "table_index": 14
+  },
+  {
+    "Item": "47595",
+    "Name": "Treatment of fracture",
+    "Cost": "$156.05",
+    "Description / recommended frequency": "Ankle Joint, hindfoot, metatarsals or toes",
+    "table_title": "Treatment of fractures",
+    "page": 9,
+    "table_index": 14
+  }
+]

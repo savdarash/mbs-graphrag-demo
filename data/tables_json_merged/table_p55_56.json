@@ -1,0 +1,47 @@
+[
+  {
+    "Item": "224",
+    "Name": "Brief Health Assessment",
+    "Cost": "$54.10",
+    "Description / recommended frequency": "Professional attendance by a medical practitioner to  perform a brief health assessment, lasting not more  than 30 minutes and including: (a) collection of relevant  information, including taking a patient history; and (b) a  basic physical examination; and (c) initiating  interventions and referrals as indicated; and (d) providing  the patient with preventive health care advice and  information.",
+    "table_title": "Health assessments",
+    "page": 55,
+    "table_index": 56
+  },
+  {
+    "Item": "225",
+    "Name": "Standard Health Assessment",
+    "Cost": "$125.70",
+    "Description / recommended frequency": "Professional attendance by a medical practitioner to  perform a standard health assessment, lasting more  than 30 minutes but less than 45 minutes, including:  (a) detailed information collection, including taking a  patient history; and (b) an extensive physical  examination; and (c) initiating interventions and referrals  as indicated; and (d) providing a preventive health care  strategy for the patient.",
+    "table_title": "Health assessments",
+    "page": 55,
+    "table_index": 56
+  },
+  {
+    "Item": "226",
+    "Name": "Long Health Assessment",
+    "Cost": "$173.40",
+    "Description / recommended frequency": "Professional attendance by a medical practitioner to  perform a long health assessment, lasting at least 45  minutes but less than 60 minutes, including: (a)  comprehensive information collection, including taking a  patient history; and (b) an extensive examination of the  patient’s medical condition and physical function; and (c)  initiating interventions and referrals as indicated; and (d)  providing a basic preventive health care management  plan for the patient.",
+    "table_title": "Health assessments",
+    "page": 55,
+    "table_index": 56
+  },
+  {
+    "Item": "227",
+    "Name": "Prolonged Health Assessment",
+    "Cost": "$245.00",
+    "Description / recommended frequency": "Professional attendance by a medical practitioner to  perform a prolonged health assessment (lasting at least  60 minutes) including: (a) comprehensive information  collection, including taking a patient history; and (b) an  extensive examination of the patient’s medical condition,  and physical, psychological and social function; and (c)  initiating interventions or referrals as indicated; and (d)  providing a comprehensive preventive health care  management plan for the patient.",
+    "table_title": "Health assessments",
+    "page": 55,
+    "table_index": 56
+  },
+  {
+    "Item": "228",
+    "Name": "Aboriginal and Torres Strait  Islander Health Assessment",
+    "Cost": "$193.45",
+    "Description / recommended frequency": "Professional attendance by a medical practitioner at  consulting rooms or in another place other than a  hospital or residential aged care facility, for a health  assessment of a patient who is of Aboriginal or Torres  Strait Islander descent—this item or item 715 not more  than once in a 9 month period.",
+    "table_title": "Health assessments",
+    "page": 55,
+    "table_index": 56
+  }
+]

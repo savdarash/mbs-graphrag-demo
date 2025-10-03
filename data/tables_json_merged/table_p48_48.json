@@ -1,0 +1,56 @@
+[
+  {
+    "Item": "179",
+    "Name": "Level A – Brief  Consultation – In Rooms",
+    "Cost": "$15.70",
+    "Description / recommended frequency": "Professional attendance at consulting rooms of not more than  5 minutes in duration (other than a service to which any other  item applies) - each attendance, by a medical practitioner in an  eligible area.",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Consultation item numbers",
+    "page": 48,
+    "table_index": 48
+  },
+  {
+    "Item": "181",
+    "Name": "Level A – Brief  Consultation – Home Visit",
+    "Benefit": "*see  note in Description",
+    "Description / recommended frequency": "Professional attendance (other than an attendance at  consulting rooms or a residential aged care facility or a service  to which any other item in the table applies), not more than   5 minutes in duration - an attendance on one or more patients  at one place on one occasion - each patient, by a medical  practitioner in an eligible area. (See MBS online for fee  calculation).    * The fee for 179, plus $24.00 divided by the number of patients  seen, up to a maximum of six patients. For seven or more  patients - the fee for item 179 plus $1.90 per patient.",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Consultation item numbers",
+    "page": 48,
+    "table_index": 48
+  },
+  {
+    "Item": "90183",
+    "Name": "Level A – Brief  Consultation – RACF  Visit",
+    "Benefit": "$15.70",
+    "Description / recommended frequency": "Professional attendance (other than a service to which any  other item applies) at a residential aged care facility (other than  a professional attendance at a self-contained unit) or  professional attendance at consulting rooms situated within  such a complex where the patient is accommodated in the  residential aged care facility (that is not accommodation in a  self-contained unit) of not more than 5 minutes in duration — an attendance on one or more patients at one residential aged  care facility on one occasion— each patient, by medical  practitioner in an eligible area.",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Consultation item numbers",
+    "page": 48,
+    "table_index": 48
+  },
+  {
+    "Item": "185",
+    "Name": "Level B – Standard   Consultation – In Rooms",
+    "Benefit": "$34.25",
+    "Description / recommended frequency": "Professional attendance at consulting rooms of more than   5 minutes in duration but not more than 25 minutes (other  than a service to which any other item applies) - each  attendance, by a medical practitioner in an eligible area.",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Consultation item numbers",
+    "page": 48,
+    "table_index": 48
+  },
+  {
+    "Item": "187",
+    "Name": "Level B – Standard   Consultation – Home Visit",
+    "Benefit": "*see  note in Description",
+    "Description / recommended frequency": "* Professional attendance (other than an attendance at  consulting rooms or a residential aged care facility or a service  to which any other item in the table applies) of more than   5 minutes in duration but not more than 25 minutes—an  attendance on one or more patients at one place on one  occasion - each patient, by a medical practitioner in an eligible  area. (See MBS online for fee calculation).   The fee for item 185, plus $24.00 divided by the number of  patients seen, up to a maximum of six patients. For seven or  more patients - the fee for item 185 plus $1.90 per patient.",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Consultation item numbers",
+    "page": 48,
+    "table_index": 48
+  },
+  {
+    "Item": "90188",
+    "Name": "Level B – Standard   Consultation – RACF Visit",
+    "Benefit": "$34.25",
+    "Description / recommended frequency": "Professional attendance (other than a service to which any  other item applies) at a residential aged care facility (other than  a professional attendance at a self-contained unit) or  professional attendance at consulting rooms situated within  such a complex where the patient is accommodated in the  residential aged care facility (that is not accommodation in a  self-contained unit) of more than 5 minutes in duration but  not more than 25 minutes - an attendance on one or more  patients at one residential aged care facility on one occasion -each patient, by a medical practitioner in an eligible area.",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Consultation item numbers",
+    "page": 48,
+    "table_index": 48
+  }
+]

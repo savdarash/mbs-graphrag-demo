@@ -1,0 +1,29 @@
+[
+  {
+    "Item": "286",
+    "Name": "Long GP Focused  Psychological Strategies – In  Rooms",
+    "Cost": "$121.00",
+    "Description / recommended frequency": "Professional attendance at consulting rooms by a  medical practitioner, for providing focused psychological  strategies for assessed mental disorders by a medical  practitioner registered with the Chief Executive  Medicare as meeting the credentialing requirements for  provision of this service, and lasting at least 40  minutes.",
+    "table_title": "Mental health",
+    "page": 56,
+    "table_index": 57
+  },
+  {
+    "Item": "287",
+    "Name": "Long GP Focused  Psychological Strategies –  Out of Rooms",
+    "Cost": "*see note",
+    "Description / recommended frequency": "Professional attendance at a place other than  consulting rooms by a medical practitioner, for providing  focused psychological strategies for assessed mental  disorders by a medical practitioner registered with the  Chief Executive Medicare as meeting the credentialing  requirements for provision of this service, and lasting  at least 40 minutes. (See MBS online for fee  calculation).  The fee for item 286, plus $23.70 divided by the  number of patients seen, up to a maximum of six  patients. For seven or more patients - the fee for item  286 plus $1.85 per patient.",
+    "table_title": "Mental health",
+    "page": 58,
+    "table_index": 59
+  },
+  {
+    "Item": "792",
+    "Name": "Non-directive pregnancy  support counselling",
+    "Cost": "$69.80",
+    "Description / recommended frequency": "Professional attendance of at least 20 minutes in  duration at consulting rooms by a medical practitioner  who is registered with the Chief Executive Medicare as  meeting the credentialing requirements for provision of  this service for the purpose of providing non-directive  pregnancy support counselling to a person who: (a) is  currently pregnant; or (b) has been pregnant in the 12  months preceding the provision of the first service to  which this item or items 4001, 81000, 81005 or 81010  applies in relation to that pregnancy.",
+    "table_title": "792  Non-directive pregnancy  support counselling",
+    "page": 58,
+    "table_index": 59
+  }
+]

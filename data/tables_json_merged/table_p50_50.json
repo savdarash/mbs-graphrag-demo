@@ -1,0 +1,92 @@
+[
+  {
+    "Item": "191",
+    "Name": "Level C – Long  Consultation – Home Visit",
+    "Cost": "-",
+    "Description / recommended frequency": "Professional attendance (other than an attendance at  consulting rooms or a residential aged care facility or a service  to which any other item in the table applies) of more than 25  minutes in duration but not more than 45 minutes -an  attendance on one or more patients at one place on one  occasion - each patient, by a medical practitioner in an eligible  area. (See MBS online for fee calculation).",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Consultation item numbers",
+    "page": 50,
+    "table_index": 50
+  },
+  {
+    "Item": "90202",
+    "Name": "Level C – Long  Consultation – RACF Visit",
+    "Cost": "$66.35",
+    "Description / recommended frequency": "Professional attendance (other than a service to which any  other item applies) at a residential aged care facility (other  than a professional attendance at a self-contained unit) or  professional attendance at consulting rooms situated within  such a complex where the patient is accommodated in the  residential aged care facility (that is not accommodation in a  self-contained unit) of more than 25 minutes in duration but  not more than 45 minutes - an attendance on one or more  patients at one residential aged care facility on one occasion -  each patient, by a medical practitioner in an eligible area.",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Consultation item numbers",
+    "page": 50,
+    "table_index": 50
+  },
+  {
+    "Item": "203",
+    "Name": "Level D – Prolonged  Consultation – In Rooms",
+    "Cost": "$97.70",
+    "Description / recommended frequency": "Professional  attendance  at  consulting  rooms  of  more  than  45 minutes in duration (other than a service to which any other  item applies) - each attendance, by a medical practitioner in an  eligible area.",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Consultation item numbers",
+    "page": 50,
+    "table_index": 50
+  },
+  {
+    "Item": "206",
+    "Name": "Level D – Prolonged  Consultation – Home Visit",
+    "Cost": "*see  note",
+    "Description / recommended frequency": "* Professional attendance (other than an attendance at  consulting rooms or a residential aged care facility or a service  to which any other item in the table applies) of more than 45  minutes in duration - an attendance on one or more patients at  one place on one occasion - each patient, by a medical  practitioner in an eligible area. (See MBS online for fee  calculation).  The fee for item 189, plus $24.00 divided by the number of  patients seen, up to a maximum of six patients. For seven or  more patients - the fee for item 189 plus $1.90 per patient.",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Consultation item numbers",
+    "page": 50,
+    "table_index": 50
+  },
+  {
+    "Item": "90212",
+    "Name": "Level D – Prolonged  Consultation – RACF Visit",
+    "Cost": "$97.70",
+    "Description / recommended frequency": "Professional attendance (other than a service to which any  other item applies) at a residential aged care facility (other  than a professional attendance at a self-contained unit) or  professional attendance at consulting rooms situated within  such a complex where the patient is accommodated in the  residential aged care facility (that is not accommodation in a  self-contained unit) of more than 45 minutes in duration - an  attendance on one or more  patients  at  one  residential  aged  care  facility  on  one occasion - each patient, by a  medical practitioner in an eligible area.",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Consultation item numbers",
+    "page": 50,
+    "table_index": 50
+  },
+  {
+    "Item": "10990",
+    "Name": "Bulk Billing Item",
+    "Cost": "$7.15",
+    "Description / recommended frequency": "DVA, under 16s and Commonwealth Concession Card holders.  Can be claimed concurrently for eligible patients.",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Consultation item numbers",
+    "page": 50,
+    "table_index": 50
+  },
+  {
+    "Item": "10991",
+    "Name": "Bulk Billing Item",
+    "Cost": "$10.80",
+    "Description / recommended frequency": "DVA, under 16s and Commonwealth Concession Card holders.  Region specific. Can be claimed concurrently for eligible  patients.",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Consultation item numbers",
+    "page": 50,
+    "table_index": 50
+  },
+  {
+    "Item": "11506",
+    "Name": "Spirometry",
+    "Cost": "$19.95",
+    "Description / recommended frequency": "Measurement of respiratory function before and after inhalation  of bronchodilator.",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Consultation item numbers",
+    "page": 50,
+    "table_index": 50
+  },
+  {
+    "Item": "11707",
+    "Name": "ECG",
+    "Cost": "$17.85",
+    "Description / recommended frequency": "12 Lead Electrocardiography, tracing only.",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Consultation item numbers",
+    "page": 50,
+    "table_index": 50
+  },
+  {
+    "Item": "11731",
+    "Name": "Implanted  electrocardiogram loop  recording",
+    "Cost": "$33.70",
+    "Description / recommended frequency": "Implanted electrocardiogram loop recording, by a medical  practitioner, including reprogramming when required; retrieval of  stored data, analysis, interpretation and report by a medical  practitioner. Applicable once in a 4 week period.",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Consultation item numbers",
+    "page": 50,
+    "table_index": 50
+  }
+]

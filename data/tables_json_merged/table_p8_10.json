@@ -1,0 +1,56 @@
+[
+  {
+    "Item": "31362",
+    "Name": "Excision of lesion",
+    "Cost": "$129.75",
+    "Description / recommended frequency": "Benign <14mm",
+    "table_title": "Removal of Lesion from tough site (face, neck, scalp, nipple, knee and below, wrist and below)",
+    "page": 8,
+    "table_index": 10
+  },
+  {
+    "Item": "31364",
+    "Name": "Excision of lesion",
+    "Cost": "$167.20",
+    "Description / recommended frequency": "Benign >14mm",
+    "table_title": "Removal of Lesion from tough site (face, neck, scalp, nipple, knee and below, wrist and below)",
+    "page": 8,
+    "table_index": 10
+  },
+  {
+    "Item": "31361",
+    "Name": "Excision of lesion",
+    "Cost": "$180.80",
+    "Description / recommended frequency": "Malignant (BCC/SCC) <14mm",
+    "table_title": "Removal of Lesion from tough site (face, neck, scalp, nipple, knee and below, wrist and below)",
+    "page": 8,
+    "table_index": 10
+  },
+  {
+    "Item": "31363",
+    "Name": "Excision of lesion",
+    "Cost": "$236.55",
+    "Description / recommended frequency": "Malignant (BCC/SCC) >14mm",
+    "table_title": "Removal of Lesion from tough site (face, neck, scalp, nipple, knee and below, wrist and below)",
+    "page": 8,
+    "table_index": 10
+  },
+  {
+    "Item": "31372",
+    "Cost": "Excision of lesion",
+    "Benefit": "$298.95",
+    "Description / recommended frequency": "Nasty (Melanoma) <14mm",
+    "table_title": "Removal of Lesion from tough site (face, neck, scalp, nipple, knee and below, wrist and below)",
+    "page": 8,
+    "table_index": 10
+  },
+  {
+    "Item": "31373",
+    "Name": "Excision of lesion",
+    "Cost": "$345.55",
+    "Description / recommended frequency": "Nasty (Melanoma) >14mm",
+    "table_title": "Removal of Lesion from tough site (face, neck, scalp, nipple, knee and below, wrist and below)",
+    "page": 8,
+    "table_index": 10
+  }
+]

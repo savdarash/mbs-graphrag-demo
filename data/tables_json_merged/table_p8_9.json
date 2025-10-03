@@ -1,0 +1,47 @@
+[
+  {
+    "Item": "31357",
+    "Name": "Excision of lesion",
+    "Cost": "$106.20",
+    "Description / recommended frequency": "Benign <6mm",
+    "table_title": "Removal of lesion from tough site (nose, eyelid, eyebrow, lip, ear, digit or genitalia)",
+    "page": 8,
+    "table_index": 9
+  },
+  {
+    "Item": "31360",
+    "Name": "Excision of lesion",
+    "Cost": "$162.70",
+    "Description / recommended frequency": "Benign >6mm",
+    "table_title": "Removal of lesion from tough site (nose, eyelid, eyebrow, lip, ear, digit or genitalia)",
+    "page": 8,
+    "table_index": 9
+  },
+  {
+    "Item": "31356",
+    "Name": "Excision of lesion",
+    "Cost": "$214.35",
+    "Description / recommended frequency": "Malignant (BCC/SCC) <6mm",
+    "table_title": "Removal of lesion from tough site (nose, eyelid, eyebrow, lip, ear, digit or genitalia)",
+    "page": 8,
+    "table_index": 9
+  },
+  {
+    "Item": "31358",
+    "Name": "Excision of lesion",
+    "Cost": "$262.35",
+    "Description / recommended frequency": "Malignant (BCC/SCC) >6mm",
+    "table_title": "Removal of lesion from tough site (nose, eyelid, eyebrow, lip, ear, digit or genitalia)",
+    "page": 8,
+    "table_index": 9
+  },
+  {
+    "Item": "31371",
+    "Name": "Excision of lesion",
+    "Cost": "$345.70",
+    "Description / recommended frequency": "Nasty (Melanoma) all sizes",
+    "table_title": "Removal of lesion from tough site (nose, eyelid, eyebrow, lip, ear, digit or genitalia)",
+    "page": 8,
+    "table_index": 9
+  }
+]

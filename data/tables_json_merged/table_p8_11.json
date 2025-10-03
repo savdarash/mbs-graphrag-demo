@@ -1,0 +1,83 @@
+[
+  {
+    "Item": "31366",
+    "Name": "Excision of lesion",
+    "Cost": "$92.50",
+    "Description / recommended frequency": "Benign <15mm",
+    "table_title": "Removal of lesion from any other site",
+    "page": 8,
+    "table_index": 11
+  },
+  {
+    "Item": "31368",
+    "Name": "Excision of lesion",
+    "Cost": "$121.60",
+    "Description / recommended frequency": "Benign >15-30mm",
+    "table_title": "Removal of lesion from any other site",
+    "page": 8,
+    "table_index": 11
+  },
+  {
+    "Item": "31370",
+    "Name": "Excision of lesion",
+    "Cost": "$139.10",
+    "Description / recommended frequency": "Benign <30mm",
+    "table_title": "Removal of lesion from any other site",
+    "page": 8,
+    "table_index": 11
+  },
+  {
+    "Item": "31365",
+    "Name": "Excision of lesion",
+    "Cost": "$153.30",
+    "Description / recommended frequency": "Malignant (BCC/SCC) <14mm",
+    "table_title": "Removal of lesion from any other site",
+    "page": 8,
+    "table_index": 11
+  },
+  {
+    "Item": "31367",
+    "Name": "Excision of lesion",
+    "Cost": "$206.85",
+    "Description / recommended frequency": "Malignant (BCC/SCC) >14mm",
+    "table_title": "Removal of lesion from any other site",
+    "page": 8,
+    "table_index": 11
+  },
+  {
+    "Item": "31369",
+    "Name": "Excision of lesion",
+    "Cost": "$238.15",
+    "Description / recommended frequency": "Malignant (BCC/SCC) >14mm",
+    "table_title": "Removal of lesion from any other site",
+    "page": 8,
+    "table_index": 11
+  },
+  {
+    "Item": "31374",
+    "Name": "Excision of lesion",
+    "Cost": "$273.00",
+    "Description / recommended frequency": "Nasty (Melanoma) <15mm",
+    "table_title": "Removal of lesion from any other site",
+    "page": 8,
+    "table_index": 11
+  },
+  {
+    "Item": "31375",
+    "Name": "Excision of lesion",
+    "Benefit": "$293.80",
+    "Description / recommended frequency": "Nasty (Melanoma) >15-30mm",
+    "table_title": "Removal of lesion from any other site",
+    "page": 8,
+    "table_index": 11
+  },
+  {
+    "Item": "31376",
+    "Name": "Excision of lesion",
+    "Cost": "$340.55",
+    "Description / recommended frequency": "Nasty (Melanoma)>30mm",
+    "table_title": "Removal of lesion from any other site",
+    "page": 8,
+    "table_index": 11
+  }
+]

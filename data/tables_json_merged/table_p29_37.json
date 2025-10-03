@@ -1,0 +1,56 @@
+[
+  {
+    "Item": "930",
+    "Name": "Organise and coordinate a case  conference  15-20 minutes  $80.55",
+    "Cost": "$80.55",
+    "Description / recommended frequency": "Attendance by a general practitioner, as a member of a  multidisciplinary case conference team, to organise and  coordinate a mental health case conference, if the conference  lasts for at least 15 minutes, but for less than 20 minutes.",
+    "table_title": "GP mental health case conferencing",
+    "page": 29,
+    "table_index": 37
+  },
+  {
+    "Item": "933",
+    "Name": "Organise and coordinate a case  conference   20-40 minutes  $137.75",
+    "Cost": "$137.75",
+    "Description / recommended frequency": "Attendance by a general practitioner, as a member of a  multidisciplinary case conference team, to organise and  coordinate a mental health case conference, if the conference  lasts for at least 20 minutes, but for less than 40 minutes.",
+    "table_title": "GP mental health case conferencing",
+    "page": 29,
+    "table_index": 37
+  },
+  {
+    "Item": "935",
+    "Name": "Organise and coordinate a case  conference   >40 mins  $229.65",
+    "Cost": "$229.65",
+    "Description / recommended frequency": "Attendance by a general practitioner, as a member of a  multidisciplinary case conference team, to organise and  coordinate a mental health case conference, if the conference  lasts for at least 40 minutes.",
+    "table_title": "GP mental health case conferencing",
+    "page": 29,
+    "table_index": 37
+  },
+  {
+    "Item": "937",
+    "Name": "Participate in a case conference   15-20 minutes  $59.20",
+    "Cost": "$59.20",
+    "Description / recommended frequency": "Attendance by a general practitioner, as a member of a  multidisciplinary case conference team, to participate in a  mental health case conference, if the conference lasts for at  least 15 minutes, but for less than 20 minutes.",
+    "table_title": "GP mental health case conferencing",
+    "page": 29,
+    "table_index": 37
+  },
+  {
+    "Item": "943",
+    "Name": "Participate in a case conference   20-40 minutes  $101.45",
+    "Cost": "$101.45",
+    "Description / recommended frequency": "Attendance by a general practitioner, as a member of a  multidisciplinary case conference team, to participate in a  mental health case conference, if the conference lasts for at  least 20 minutes, but for less than 40 minutes.",
+    "table_title": "GP mental health case conferencing",
+    "page": 29,
+    "table_index": 37
+  },
+  {
+    "Item": "945",
+    "Name": "Participate in a case conference   >40 minutes  $168.80",
+    "Cost": "$168.80",
+    "Description / recommended frequency": "Attendance by a general practitioner, as a member of a  multidisciplinary case conference team, to participate in a  mental health case conference, if the conference lasts for at  least 40 minutes.",
+    "table_title": "GP mental health case conferencing",
+    "page": 29,
+    "table_index": 37
+  }
+]

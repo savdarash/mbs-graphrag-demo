@@ -1,0 +1,56 @@
+[
+  {
+    "Item": "11505",
+    "Name": "Spirometry (Diagnosis)",
+    "Cost": "$39.90",
+    "Description / recommended frequency": "To confirm diagnosis of Asthma, COPD or another cause of  airflow limitation – once in a 12-month period.",
+    "table_title": "Other common item numbers",
+    "page": 6,
+    "table_index": 6
+  },
+  {
+    "Item": "11506",
+    "Name": "Spirometry Monitoring",
+    "Cost": "$19.95",
+    "Description / recommended frequency": "Measurement of spirometry before and after inhalation of  bronchodilator to confirm diagnosis of Asthma, COPD other  causes.",
+    "table_title": "Other common item numbers",
+    "page": 6,
+    "table_index": 6
+  },
+  {
+    "Item": "11309",
+    "Name": "Audiometry",
+    "Cost": "$25.50",
+    "Description / recommended frequency": "Audiogram, air conduction.",
+    "table_title": "Other common item numbers",
+    "page": 6,
+    "table_index": 6
+  },
+  {
+    "Item": "11707",
+    "Name": "ECG",
+    "Cost": "$17.85",
+    "Description / recommended frequency": "12 lead electrocardiography, tracing only by medical  practitioner.",
+    "table_title": "Other common item numbers",
+    "page": 6,
+    "table_index": 6
+  },
+  {
+    "Item": "11610",
+    "Name": "Ankle Brachial Index (ankle and wrist can both be  billed)",
+    "Benefit": "$61.70",
+    "Description / recommended frequency": "Measurement of posterior tibial and dorsalis pedis (or toe) and  brachial arterial pressures bilaterally using Doppler or  plethysmography techniques, for the evaluation of lower  extremity arterial disease, examination, hard copy trace and  report.",
+    "table_title": "Other common item numbers",
+    "page": 6,
+    "table_index": 6
+  },
+  {
+    "Item": "11607",
+    "Name": "24-hour Blood pressure  monitoring",
+    "Cost": "$99.75",
+    "Description / recommended frequency": "Continuous ambulatory blood pressure recording for 24 hours  or more for a patient.",
+    "table_title": "Other common item numbers",
+    "page": 6,
+    "table_index": 6
+  }
+]

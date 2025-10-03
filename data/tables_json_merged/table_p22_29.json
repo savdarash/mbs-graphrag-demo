@@ -1,0 +1,38 @@
+[
+  {
+    "Item": "10987",
+    "Name": "Follow Up Health Services for  Indigenous people",
+    "Cost": "$27.30",
+    "Description / recommended frequency": "Follow-up services provided by Practice Nurse or Aboriginal and  Torres Strait Islander Health Practitioner for an Indigenous  person who has received a Health Assessment (715), not an  admitted patient of a hospital. Maximum of 10 services per  patient, per calendar year.",
+    "table_title": "Practice nurse/Aboriginal and Torres Strait Islander health practitioners (ATSIHP)* Item numbers as of July 2024",
+    "page": 22,
+    "table_index": 29
+  },
+  {
+    "Item": "10988",
+    "Name": "Immunisation",
+    "Cost": "$13.65",
+    "Description / recommended frequency": "Immunisation provided to a person on behalf of the medical  practitioner by an Aboriginal and Torres Strait Islander Health  Practitioner. Claimed once per patient visit even if multiple  vaccines given.",
+    "table_title": "Practice nurse/Aboriginal and Torres Strait Islander health practitioners (ATSIHP)* Item numbers as of July 2024",
+    "page": 22,
+    "table_index": 29
+  },
+  {
+    "Item": "10989",
+    "Name": "Wound Treatment",
+    "Cost": "$13.65",
+    "Description / recommended frequency": "Treatment of wound (other than normal after care) provided by  an Aboriginal and Torres Strait Islander Health Practitioner if the  treatment is provided on behalf of, and under supervision of, a  medical practitioner and the person is not admitted to hospital",
+    "table_title": "Practice nurse/Aboriginal and Torres Strait Islander health practitioners (ATSIHP)* Item numbers as of July 2024",
+    "page": 22,
+    "table_index": 29
+  },
+  {
+    "Item": "10997",
+    "Name": "Chronic Disease Management",
+    "Cost": "$13.65",
+    "Description / recommended frequency": "Monitoring and support for patients being managed under a  GPMP or TCA. Not more than 5, per patient, per calendar year.",
+    "table_title": "Practice nurse/Aboriginal and Torres Strait Islander health practitioners (ATSIHP)* Item numbers as of July 2024",
+    "page": 22,
+    "table_index": 29
+  }
+]

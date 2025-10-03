@@ -1,0 +1,47 @@
+[
+  {
+    "Item": "721",
+    "Name": "GP Management Plan(GPMP)",
+    "Cost": "$164.35",
+    "Description / recommended frequency": "Management plan for patients with a chronic or terminal condition.  Not more than once yearly unless clinically required, e.g. patient  unable to meet the goals set due to chronic condition or hospital stay.  GP needs to indicate in the clinical notes on the Medicare Bulk Bill  form prior to billing the service.",
+    "table_title": "Chronic disease management",
+    "page": 21,
+    "table_index": 26
+  },
+  {
+    "Item": "723",
+    "Name": "Team Care Arrangement  (TCA)",
+    "Cost": "$130.25",
+    "Description / recommended frequency": "Management plan for patients with a chronic or terminal condition and  complex needs requiring ongoing care from a team, including the GP  and at least 2 other health or care providers. Enables referral for 5  rebated allied health services. Not more than once yearly unless  clinically required. e.g. patient unable to meet the goals set due to  chronic condition or hospital stay. GP needs to indicate in the clinical  notes on the Medicare Bulk Bill form prior to billing the service.",
+    "table_title": "Chronic disease management",
+    "page": 21,
+    "table_index": 26
+  },
+  {
+    "Item": "732",
+    "Name": "Review of GP  Management Plan and/or  Team Care Arrangement",
+    "Cost": "$82.10",
+    "Description / recommended frequency": "The recommended frequency is every 6 months. The minimum  claiming period is 3 months. If a GPMP and TCA are both reviewed  on the same date item 732 can be claimed twice on the same day.",
+    "table_title": "Chronic disease management",
+    "page": 21,
+    "table_index": 26
+  },
+  {
+    "Item": "729",
+    "Name": "GP Contribution to, or  Review of,  Multidisciplinary Care  Plan",
+    "Cost": "$80.40",
+    "Description / recommended frequency": "Contribution by a medical practitioner (including a general  practitioner, but not including a specialist or consultant physician), to  a multidisciplinary care plan prepared by another provider or a review  of a multidisciplinary care plan prepared by another provider (other  than a service associated with a service to which any of items 735 to  758 apply). Not more than once every 3 months.",
+    "table_title": "Chronic disease management",
+    "page": 21,
+    "table_index": 26
+  },
+  {
+    "Item": "731",
+    "Name": "GP Contribution to, or  Review of,  Multidisciplinary Care  Plan prepared by RACF",
+    "Cost": "$80.20",
+    "Description / recommended frequency": "GP contribution to, or review of, a multidisciplinary care plan prepared  by RACF, at the request of the facility, for patients with a chronic or  terminal condition and complex needs requiring ongoing care from a  team including the GP and at least 2 other health or care providers.  Not more than once every 3 months (other than a service associated  with a service to which items 735 to 758 apply).",
+    "table_title": "Chronic disease management",
+    "page": 21,
+    "table_index": 26
+  }
+]

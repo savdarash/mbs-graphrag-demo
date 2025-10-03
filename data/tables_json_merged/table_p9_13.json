@@ -1,0 +1,47 @@
+[
+  {
+    "Item": "30026",
+    "Name": "Sutures to skin and subcut tissue",
+    "Cost": "$50.60",
+    "Description / recommended frequency": "Suture <7cm Superficial",
+    "table_title": "Sutures (items can be used for tissue adhesive resin)",
+    "page": 9,
+    "table_index": 13
+  },
+  {
+    "Item": "30029",
+    "Name": "Sutures to skin and subcut tissue",
+    "Cost": "$87.20",
+    "Description / recommended frequency": "Suture <7cm Deep",
+    "table_title": "Sutures (items can be used for tissue adhesive resin)",
+    "page": 9,
+    "table_index": 13
+  },
+  {
+    "Item": "30035",
+    "Name": "Sutures to skin and subcut tissue",
+    "Cost": "$113.90",
+    "Description / recommended frequency": "Suture <7cm Face or Neck Deep",
+    "table_title": "Sutures (items can be used for tissue adhesive resin)",
+    "page": 9,
+    "table_index": 13
+  },
+  {
+    "Item": "30032",
+    "Name": "Sutures to skin and subcut tissue",
+    "Cost": "$79.90",
+    "Description / recommended frequency": "Suture <7cm Face or Neck Superficial",
+    "table_title": "Sutures (items can be used for tissue adhesive resin)",
+    "page": 9,
+    "table_index": 13
+  },
+  {
+    "Item": "30038",
+    "Name": "Sutures to skin and subcut tissue",
+    "Cost": "$87.20",
+    "Description / recommended frequency": "Suture >7cm Superficial",
+    "table_title": "Sutures (items can be used for tissue adhesive resin)",
+    "page": 9,
+    "table_index": 13
+  }
+]

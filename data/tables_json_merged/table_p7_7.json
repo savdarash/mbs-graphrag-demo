@@ -1,0 +1,164 @@
+[
+  {
+    "Item": "14206",
+    "Name": "Implant (Implanon)",
+    "Cost": "$34.50",
+    "Description / recommended frequency": "Hormone or living tissue implant (implanon) by cannula.",
+    "table_title": "Other common item numbers",
+    "page": 7,
+    "table_index": 7
+  },
+  {
+    "Item": "14203",
+    "Name": "Implant (Implanon) - if sutured",
+    "Cost": "$49.55",
+    "Description / recommended frequency": "Hormone or living tissue implant (implanon) by cannula  involving incision and suture.",
+    "table_title": "Other common item numbers",
+    "page": 7,
+    "table_index": 7
+  },
+  {
+    "Item": "30062",
+    "Name": "Implant (Implanon) removal",
+    "Cost": "$58.85",
+    "Description / recommended frequency": "Removal of Etonogestrel subcutaneous implant (e.g.  implanon).",
+    "table_title": "Other common item numbers",
+    "page": 7,
+    "table_index": 7
+  },
+  {
+    "Item": "35503",
+    "Name": "Insertion of IUD/Mirena",
+    "Cost": "$77.65",
+    "Description / recommended frequency": "Introduction of an intra-uterine device for abnormal uterine  bleeding or contraception or for endometrial protection during  oestrogen replacement therapy.",
+    "table_title": "Other common item numbers",
+    "page": 7,
+    "table_index": 7
+  },
+  {
+    "Item": "73806",
+    "Name": "Pregnancy test",
+    "Cost": "$8.65",
+    "Description / recommended frequency": "Pregnancy test by one or more immunochemical methods.",
+    "table_title": "Other common item numbers",
+    "page": 7,
+    "table_index": 7
+  },
+  {
+    "Item": "16500",
+    "Name": "Antenatal attendance",
+    "Cost": "$45.65",
+    "Description / recommended frequency": "Antenatal attendance.",
+    "table_title": "Other common item numbers",
+    "page": 7,
+    "table_index": 7
+  },
+  {
+    "Item": "16591",
+    "Name": "Planning and management of a  pregnancy",
+    "Cost": "$138.15",
+    "Description / recommended frequency": "Planning and management of a pregnancy if the pregnancy  has progressed beyond 28 weeks, the service includes a  mental health assessment. Only once per pregnancy.",
+    "table_title": "Other common item numbers",
+    "page": 7,
+    "table_index": 7
+  },
+  {
+    "Item": "16407",
+    "Name": "Postnatal attendance",
+    "Cost": "$69.45",
+    "Description / recommended frequency": "Postnatal attendance between 4-8 weeks after birth lasting at  least 20 minutes and includes Mental health assessment.",
+    "table_title": "Other common item numbers",
+    "page": 7,
+    "table_index": 7
+  },
+  {
+    "Item": "4001",
+    "Name": "Nondirective pregnancy  counselling",
+    "Cost": "$87.25",
+    "Description / recommended frequency": "Professional attendance of at least 20 minutes in duration for  the purpose of providing non-directive pregnancy support  counselling to a patient who is either currently pregnant of has  been in the preceding 12 months.",
+    "table_title": "Other common item numbers",
+    "page": 7,
+    "table_index": 7
+  },
+  {
+    "Item": "13757",
+    "Name": "Venesection",
+    "Cost": "$70.65",
+    "Description / recommended frequency": "Therapeutic Venesection for the management of  haemochromatosis.",
+    "table_title": "Other common item numbers",
+    "page": 7,
+    "table_index": 7
+  },
+  {
+    "Item": "41677",
+    "Name": "Nasal Cauterisaiton",
+    "Cost": "$87.20",
+    "Description / recommended frequency": "Nasal haemorrhage, arrest of during an episode of epistaxis  by cauterization or nasal cavity packing, or both.",
+    "table_title": "Other common item numbers",
+    "page": 7,
+    "table_index": 7
+  },
+  {
+    "Item": "30219",
+    "Name": "Drainage of abscess, Haematoma",
+    "Cost": "$26.50",
+    "Description / recommended frequency": "Haematoma, furuncle, small abscess or similar lesion- incision  with drainage.",
+    "table_title": "Other common item numbers",
+    "page": 7,
+    "table_index": 7
+  },
+  {
+    "Item": "32147",
+    "Name": "Incision of Perianal Abscess",
+    "Cost": "$43.65",
+    "Description / recommended frequency": "Perianal Thrombosis, incision of [multiple option]",
+    "table_title": "Other common item numbers",
+    "page": 7,
+    "table_index": 7
+  },
+  {
+    "Item": "42644",
+    "Name": "Removal of foreign body -imbedded",
+    "Cost": "$69.90",
+    "Description / recommended frequency": "Cornea or Sclera, complete removal of embedded foreign  body.",
+    "table_title": "Other common item numbers",
+    "page": 7,
+    "table_index": 7
+  },
+  {
+    "Item": "30064",
+    "Name": "Removal of foreign body - Subcut",
+    "Cost": "$106.45",
+    "Description / recommended frequency": "Subcutaneous foreign body, removal of requiring incision and  exploration, including closure of wound.",
+    "table_title": "Other common item numbers",
+    "page": 7,
+    "table_index": 7
+  },
+  {
+    "Item": "36800",
+    "Name": "Bladder Catheterisation",
+    "Cost": "$26.70",
+    "Description / recommended frequency": "Bladder, Catheterisation of where no other procedure is  performed.",
+    "table_title": "Other common item numbers",
+    "page": 7,
+    "table_index": 7
+  },
+  {
+    "Item": "30003",
+    "Name": "Burns dressing",
+    "Cost": "$35.20",
+    "Description / recommended frequency": "Burns, involving >1% but <3% of total body surface.",
+    "table_title": "Other common item numbers",
+    "page": 7,
+    "table_index": 7
+  },
+  {
+    "Item": "30202",
+    "Name": "Cryotherapy",
+    "Cost": "$46.80",
+    "Description / recommended frequency": "Removal of confirmed malignant neoplasm of skin by liquid  nitrogen.",
+    "table_title": "Other common item numbers",
+    "page": 7,
+    "table_index": 7
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "Item": "82200",
+    "Name": "Brief  <5 minutes",
+    "Cost": "$14.20",
+    "Description / recommended frequency": "Professional attendance by a participating nurse practitioner for an  obvious problem characterised by the straightforward nature of the  task that requires a short patient history and, if required, limited  examination and management.",
+    "table_title": "Nurse practitioner - MBS item numbers- Routine consultations",
+    "page": 60,
+    "table_index": 61
+  },
+  {
+    "Item": "82205",
+    "Name": "Standard  5-24 minutes",
+    "Cost": "$31.05",
+    "Description / recommended frequency": "Professional attendance by a participating nurse practitioner lasting  less than 20 minutes and including any of the following:  a)    taking a history;  b)    undertaking clinical examination;  c)    arranging any necessary investigation;  d)    implementing a management plan;  e)    providing appropriate preventive health care;  for 1 or more health related issues, with appropriate documentation.",
+    "table_title": "Nurse practitioner - MBS item numbers-Routine consultations",
+    "page": 60,
+    "table_index": 61
+  },
+  {
+    "Item": "82210",
+    "Name": "Long  25-44 minutes",
+    "Cost": "$58.85",
+    "Description / recommended frequency": "Professional attendance by a participating nurse practitioner lasting at  least 20 minutes and including any of the following:  a)    taking a detailed history;  b)    undertaking clinical examination;  c)    arranging any necessary investigation;  d)    implementing a management plan;  e)    providing appropriate preventive health care;  for 1 or more health related issues, with appropriate documentation.",
+    "table_title": "Nurse practitioner - MBS item numbersRoutine consultations",
+    "page": 60,
+    "table_index": 61
+  },
+  {
+    "Item": "82215",
+    "Name": "Prolonged>45 minutes",
+    "Cost": "$86.80",
+    "Description / recommended frequency": "Professional attendance by a participating nurse practitioner lasting at  least 40 minutes and including any of the following:  a)    taking an extensive history;  b)    undertaking clinical examination;  c)    arranging any necessary investigation;  d)    implementing a management plan;  e)    providing appropriate preventive health care;  for 1 or more health related issues, with appropriate documentation.",
+    "table_title": "Nurse practitioner - MBS item numbers-Routine consultations",
+    "page": 60,
+    "table_index": 61
+  }
+]

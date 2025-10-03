@@ -1,0 +1,38 @@
+[
+  {
+    "Item": "91192",
+    "Name": "Brief <5 minutes",
+    "Cost": "$14.20",
+    "Description / recommended frequency": "Telehealth attendance by a participating nurse practitioner for an  obvious problem characterised by the straightforward nature of the  task that requires a short patient history and, if required, limited  management.",
+    "table_title": "Nurse practitioner - MBS item numbers-Telehealth",
+    "page": 61,
+    "table_index": 62
+  },
+  {
+    "Item": "91178",
+    "Name": "Standard   5-24 minutes",
+    "Cost": "$31.05",
+    "Description / recommended frequency": "Telehealth attendance by a participating nurse practitioner lasting less  than 20 minutes if the attendance includes any of the following that  are clinically relevant:  a)  taking a short history;  b)  arranging any necessary investigation;  c)  implementing a management plan;  d)  providing appropriate preventive health care.",
+    "table_title": "Nurse practitioner - MBS item numbers-Telehealth",
+    "page": 61,
+    "table_index": 62
+  },
+  {
+    "Item": "91179",
+    "Name": "Long   25-44 minutes",
+    "Cost": "$58.50",
+    "Description / recommended frequency": "Telehealth attendance by a participating nurse practitioner lasting at  least 20 minutes if the attendance includes any of the following that  are clinically relevant:  a)  taking a detailed history;  b)  arranging any necessary investigation;  c)  implementing a management plan;  d)  providing appropriate preventive health care.",
+    "table_title": "Nurse practitioner - MBS item numbers-Telehealth",
+    "page": 61,
+    "table_index": 62
+  },
+  {
+    "Item": "91180",
+    "Name": "Prolonged  >45 minutes",
+    "Cost": "$86.80",
+    "Description / recommended frequency": "Telehealth attendance by a participating nurse practitioner lasting at  least 40 minutes if  the attendance includes any of the following that  are clinically relevant:  a)  taking an extensive history;  b)  arranging any necessary investigation;  c)  implementing a management plan;  d)  providing appropriate preventive health care.",
+    "table_title": "Nurse practitioner - MBS item numbers-Telehealth",
+    "page": 61,
+    "table_index": 62
+  }
+]

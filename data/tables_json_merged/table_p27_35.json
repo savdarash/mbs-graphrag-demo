@@ -1,0 +1,38 @@
+[
+  {
+    "Item": "81100",
+    "Name": "Assessment for Group Services by  Diabetes Educator",
+    "Cost": "$77.40",
+    "Description / Recommended Frequency": "One assessment session only by either Diabetes Educator,  Exercise Physiologist or Dietitian, per calendar year.  Medicare Allied Health Group Services for Type 2 Diabetes  Referral Form.  A report is required to be provided to the referring GP that  identifies if the patient would benefit from Group Services,  before the group services are provided to the patient.   $77.40",
+    "table_title": "completed a referral containing all components of form. For more information click here",
+    "page": 27,
+    "table_index": 35
+  },
+  {
+    "Item": "81110",
+    "Name": "Assessment for Group Services by  Exercise Physiologist",
+    "Cost": "$77.40",
+    "Description / Recommended Frequency": "One assessment session only by either Diabetes Educator,  Exercise Physiologist or Dietitian, per calendar year.  Medicare Allied Health Group Services for Type 2 Diabetes  Referral Form.  A report is required to be provided to the referring GP that  identifies if the patient would benefit from Group Services,  before the group services are provided to the patient.   $77.40",
+    "table_title": "Allied health group services for patients with type 2 diabetes",
+    "page": 27,
+    "table_index": 35
+  },
+  {
+    "Item": "81120",
+    "Name": "Assessment for Group Services  by Dietitian",
+    "Cost": "$77.40",
+    "Description / Recommended Frequency": "One assessment session only by either Diabetes Educator,  Exercise Physiologist or Dietitian, per calendar year.  Medicare Allied Health Group Services for Type 2 Diabetes  Referral Form.  A report is required to be provided to the referring GP that  identifies if the patient would benefit from Group Services,  before the group services are provided to the patient.   $77.40",
+    "table_title": "Allied health group services for patients with type 2 diabetes",
+    "page": 27,
+    "table_index": 35
+  },
+  {
+    "Item": "81105",
+    "Name": "Diabetes Education Group Services",
+      "Cost": "$19.30",
+    "Description / Recommended Frequency": "8 group per calendar year, can be 8 sessions with one provider  or a combination e.g. 3 diabetes education, 3 dietitians and 2  exercise physiology sessions.  Medicare Allied Health Group Services for Type 2 Diabetes  Referral Form.   Ensure all participants sign the Medicare Assignment of  Benefits form after the group sessions. A report back to the  referring GP is required at the completion of the group  services and all providers who provided Group Services must  contribute to this report.   $19.30",
+    "table_title": "Allied health group services for patients with type 2 diabetes",
+    "page": 27,
+    "table_index": 35
+  }
+]

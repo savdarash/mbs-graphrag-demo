@@ -1,0 +1,56 @@
+[
+  {
+    "Item": "699",
+    "Name": "Heart Health Assessment",
+    "Cost": "$82.90",
+    "Description / recommended frequency": "30 + years Lasting at least 20 minutes – see MBS for complexity of  care req.*",
+    "table_title": "Health assessments",
+    "page": 21,
+    "table_index": 27
+  },
+  {
+    "Item": "701",
+    "Name": "Brief Health Assessment",
+    "Cost": "$67.60",
+    "Description / recommended frequency": "Brief health assessment, lasting not more than 30 minutes.",
+    "table_title": "Health assessments",
+    "page": 21,
+    "table_index": 27
+  },
+  {
+    "Item": "703",
+    "Name": "Standard Health  Assessment",
+    "Cost": "$157.10",
+    "Description / recommended frequency": ">30 - 45 minutes - see MBS for complexity of care requirements.",
+    "table_title": "Health assessments",
+    "page": 21,
+    "table_index": 27
+  },
+  {
+    "Item": "705",
+    "Name": "Long Health Assessment",
+    "Cost": "$216.80",
+    "Description / recommended frequency": ">45 - <60 minutes - see MBS for complexity of care requirements.",
+    "table_title": "Health assessments",
+    "page": 21,
+    "table_index": 27
+  },
+  {
+    "Item": "707",
+    "Name": "Prolonged Health  Assessment",
+    "Cost": "$306.25",
+    "Description / recommended frequency": "> 60 minutes - see MBS for complexity of care requirements.",
+    "table_title": "Health assessments",
+    "page": 21,
+    "table_index": 27
+  },
+  {
+    "Item": "715",
+    "Name": "Aboriginal and Torres  Strait Islander Health  Assessment",
+    "Cost": "$241.85",
+    "Description / recommended frequency": "Not timed – Frequency 9-12 months.",
+    "table_title": "Health assessments",
+    "page": 21,
+    "table_index": 27
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "Item": "91193",
+    "Name": "Brief <5 minutes",
+    "Cost": "$14.20",
+    "Description / recommended frequency": "Phone attendance by a participating nurse practitioner for an obvious  problem characterised by the straightforward nature of the task that  requires a short patient history and, if required, limited management.",
+    "table_title": "Nurse practitioner - MBS item numbers-Telephone",
+    "page": 61,
+    "table_index": 63
+  },
+  {
+    "Item": "91189",
+    "Name": "Standard   5-24 minutes",
+    "Cost": "$31.05",
+    "Description / recommended frequency": "Phone attendance by a participating nurse practitioner lasting less  than 20 minutes if the attendance includes any of the following that  are clinically relevant:  a)  taking a short history;  b)  arranging any necessary investigation;  c)  implementing a management plan;  d)  providing appropriate preventive health care.",
+    "table_title": "Nurse practitioner - MBS item numbers-Telephone",
+    "page": 61,
+    "table_index": 63
+  }
+]

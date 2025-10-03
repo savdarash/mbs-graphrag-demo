@@ -1,0 +1,38 @@
+[
+  {
+    "Item": "229",
+    "Name": "GP Management Plan (GPMP)",
+    "Cost": "$131.50",
+    "Description / recommended frequency": "Attendance by a medical practitioner, for preparation of a  GP management plan for a patient (other than a service  associated with a service to which any of items 735 to  758 and items 235 to 240 apply).",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Chronic disease management",
+    "page": 52,
+    "table_index": 52
+  },
+  {
+    "Item": "230",
+    "Name": "Team Care Arrangement  (TCA)",
+    "Cost": "$104.20",
+    "Description / recommended frequency": "Attendance by a medical practitioner, to coordinate the  development of team care arrangements for a patient  (other than a service associated with a service to which  any of items 735 to 758 and items 235 to 240 apply).",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Chronic disease management",
+    "page": 52,
+    "table_index": 52
+  },
+  {
+    "Item": "231",
+    "Name": "GP Contribution to, or Review  of, Multidisciplinary Care Plan  prepared by another Provider",
+    "Cost": "$64.15",
+    "Description / recommended frequency": "Contribution by a medical practitioner, to a  multidisciplinary care plan prepared by another provider  or a review of a multidisciplinary care plan prepared by  another provider (other than a service associated with a  service to which any of items 735 to 758 and items 235  to 240 apply).",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Chronic disease management",
+    "page": 52,
+    "table_index": 52
+  },
+  {
+    "Item": "232",
+    "Name": "GP Contribution to, or Review  of, Multidisciplinary Care Plan  prepared by RACF",
+    "Cost": "$64.15",
+    "Description / recommended frequency": "Contribution by a medical practitioner, to:(a) a  multidisciplinary care plan for a patient in a residential  aged care facility, prepared by that facility, or to a review  of such a plan prepared by such a facility; or(b) a  multidisciplinary care plan prepared for a patient by  another provider before the patient is discharged from a  hospital, or to a review of such a plan prepared by  another provider(other than a service associated with a  service to which items 735 to 758 and items 235 to 240  apply).",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Chronic disease management",
+    "page": 52,
+    "table_index": 52
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "Item": "731",
+    "Name": "GP Contribution or review  of a Multidisciplinary Care  Plan",
+    "Description / recommended frequency": "Contribution by a general practitioner to:  •  a multidisciplinary care plan for a patient in a residential aged care facility,  prepared by that facility, or to a review of such a plan prepared by such a  facility; or  •  a multidisciplinary care plan prepared for a patient by another provider  before the patient is discharged from a hospital, or to a review of such a  plan prepared by another provider",
+    "table_title": "Residential aged care facility item numbers",
+    "page": 32,
+    "table_index": 40
+  },
+  {
+    "Item": "701-707",
+    "Name": "Health Assessment",
+    "Description / recommended frequency": "Comprehensive medical assessment for permanent residents of a Residential  Aged Care Facility (new and existing)",
+    "table_title": "Residential aged care facility item numbers",
+    "page": 32,
+    "table_index": 40
+  },
+  {
+    "Item": "903",
+    "Name": "Residential Medication  Management Reviews",
+    "Description / recommended frequency": "Available new residents on admission and existing permanent residents on a  “as required” basis to people who are likely to benefit from such a review.  This  includes residents for whom quality use of medicines may be an issue or  residents who are at risk of medication misadventure because of a significant  change in their condition or medication regimen.",
+    "table_title": "Residential aged care facility item numbers",
+    "page": 32,
+    "table_index": 40
+  },
+  {
+    "Item": "735",
+    "Name": "Organise and coordinate   a case conference  15-19 minutes",
+    "Description / recommended frequency": "GP to organise and coordinate, or participate in, multidisciplinary case  conferences for patients in the community or patients being discharged into the  community from hospital or people living in residential aged care facilities.",
+    "table_title": "Residential aged care facility item numbers",
+    "page": 32,
+    "table_index": 40
+  },
+  {
+    "Item": "739",
+    "Name": "Organise and coordinate   a case conference  20-39 minutes.",
+    "Description / recommended frequency": "GP to organise and coordinate, or participate in, multidisciplinary case  conferences for patients in the community or patients being discharged into the  community from hospital or people living in residential aged care facilities.",
+    "table_title": "Residential aged care facility item numbers",
+    "page": 32,
+    "table_index": 40
+  }
+]

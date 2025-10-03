@@ -1,0 +1,38 @@
+[
+  {
+    "Item": "24",
+    "Name": "Home Visit - Level B",
+    "Benefit": "$72.85",
+    "Description / recommended frequency": "Professional attendance by a general practitioner, lasting at  least 6 minutes and less than 20 minutes in a home or  hospital.",
+    "table_title": "Home visits",
+    "page": 5,
+    "table_index": 3
+  },
+  {
+    "Item": "37",
+    "Name": "Home Visit - Level C",
+    "Benefit": "$112.90",
+    "Description / recommended frequency": "Professional attendance by a general practitioner, lasting at  least 20 minutes and less than 40 minutes in a home or  hospital.",
+    "table_title": "Home visits",
+    "page": 5,
+    "table_index": 3
+  },
+  {
+    "Item": "47",
+    "Name": "Home Visit - Level D",
+    "Benefit": "$152.15",
+    "Description / recommended frequency": "Professional attendance by a general practitioner, lasting at  least 40 minutes and less than 60 minutes in a home or  hospital.",
+    "table_title": "Home visits",
+    "page": 5,
+    "table_index": 3
+  },
+  {
+    "Item": "124",
+    "Name": "Home Visit - Level E",
+    "Benefit": "$227.90",
+    "Description / recommended frequency": "Professional attendance by a general practitioner, lasting at  least 60 minutes in a home or hospital.",
+    "table_title": "Home visits",
+    "page": 5,
+    "table_index": 3
+  }
+]

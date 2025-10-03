@@ -1,0 +1,56 @@
+[
+  {
+    "Item": "735",
+    "Name":"Duration: 15-20 minutes",
+    "Cost":"$80.55",
+    "Description / recommended frequency": "•Maximum of 5 conferences per patient in 12 month period • Requires three or more providers present who  provide a service to the patient*   •  May only claim one item per case conference   •  Can be conducted face to face,  tele/videoconference or a combination GP  role:   •  Obtain consent from resident and all  participants   •  Document meeting and outcomes   •  Provide copies of outcomes to all participants   •  Read MBS requirements",
+    "table_title": "Case conference GP organises and coordinates",
+    "page": 35,
+    "table_index": 44
+  },
+  {
+    "Item": "739",
+    "Name":"Duration: 20-40 minutes",
+    "Cost":"$137.75",
+    "Description / recommended frequency": "•Maximum of 5 conferences per patient in 12 month period • Requires three or more providers present who  provide a service to the patient*   •  May only claim one item per case conference   •  Can be conducted face to face,  tele/videoconference or a combination GP  role:   •  Obtain consent from resident and all  participants   •  Document meeting and outcomes   •  Provide copies of outcomes to all participants   •  Read MBS requirements",
+    "table_title": "Case conference GP organises and coordinates",
+    "page": 35,
+    "table_index": 44
+  },
+  {
+    "Item": "743",
+    "Name":"Duration: >40 minutes",
+    "Cost":"$229.65",
+    "Description / recommended frequency": "•Maximum of 5 conferences per patient in 12 month period • Requires three or more providers present who  provide a service to the patient*   •  May only claim one item per case conference   •  Can be conducted face to face,  tele/videoconference or a combination GP  role:   •  Obtain consent from resident and all  participants   •  Document meeting and outcomes   •  Provide copies of outcomes to all participants   •  Read MBS requirements",
+    "table_title": "Case conference GP organises and coordinates",
+    "page": 35,
+    "table_index": 44
+  },
+  {
+    "Item": "747",
+    "Name":"Duration: 15-20 minutes",
+    "Cost":"$59.20",
+    "Description / recommended frequency": "•Maximum of 5 conferences per patient in 12 month period • Requires three or more providers present who  provide a service to the patient*   •  May only claim one item per case conference   •  Can be conducted face to face,  tele/videoconference or a combination GP  role:   •  Obtain consent from resident and all  participants   •  Document meeting and outcomes   •  Provide copies of outcomes to all participants   •  Read MBS requirements-Benefit = 75% on above case conference items",
+    "table_title": "Case conference GP Participates",
+    "page": 35,
+    "table_index": 44
+  },
+  {
+    "Item": "750",
+    "Name":"Duration: 20-40 minutes",
+    "Cost":"$101.45",
+    "Description / recommended frequency": "•Maximum of 5 conferences per patient in 12 month period • Requires three or more providers present who  provide a service to the patient*   •  May only claim one item per case conference   •  Can be conducted face to face,  tele/videoconference or a combination GP  role:   •  Obtain consent from resident and all  participants   •  Document meeting and outcomes   •  Provide copies of outcomes to all participants   •  Read MBS requirements-Benefit = 75% on above case conference items",
+    "table_title": "Case conference GP Participates",
+    "page": 35,
+    "table_index": 44
+  },
+    {
+    "Item": "758",
+    "Name":"Duration: >40 minutes",
+    "Cost":"$168.80",
+    "Description / recommended frequency": "• Maximum of 5 conferences per patient in 12 month period • Requires three or more providers present who  provide a service to the patient*   •  May only claim one item per case conference   •  Can be conducted face to face,  tele/videoconference or a combination GP  role:   •  Obtain consent from resident and all  participants   •  Document meeting and outcomes   •  Provide copies of outcomes to all participants   •  Read MBS requirements-Benefit = 75% on above case conference items",
+    "table_title": "Case conference GP Participates",
+    "page": 35,
+    "table_index": 44
+  }
+]

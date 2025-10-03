@@ -1,0 +1,101 @@
+[
+  {
+    "Item": "721",
+    "Name": "GP Management Plan(GPMP)",
+    "Cost":"$164.35",
+    "Description / recommended frequency": "For use when co-morbid chronic  •  disease present   Co-claiming of GP consultation items   •  (i.e. 3, 4, 23, 24 etc) with CDM items  721, 723 or 732 is not permitted for the  same patient on the same day.   721/723 minimum claim period –   •  12 months   729-732 minimum claim period –   •  3 months -  $164.35 (Benefit 75% = $118.50)",
+    "table_title": "Drug and alcohol items-Chronic disease care plans",
+    "page": 34,
+    "table_index": 43
+  },
+  {
+    "Item": "723",
+    "Name": "Team Care Arrangement(TCA)",
+    "Cost":"$130.25",
+    "Description / recommended frequency": "For use when co-morbid chronic  •  disease present   Co-claiming of GP consultation items   •  (i.e. 3, 4, 23, 24 etc) with CDM items  721, 723 or 732 is not permitted for the  same patient on the same day.   721/723 minimum claim period –   •  12 months   729-732 minimum claim period –   •  3 months- $130.25 (Benefit 75% = $93.90)",
+    "table_title": "Drug and alcohol items-Chronic disease care plans",
+    "page": 34,
+    "table_index": 43
+  },
+  {
+    "Item":"732",
+    "Name": "Review of GPMP/TCA",
+    "Cost":"$82.10",
+    "Description / recommended frequency": "For use when co-morbid chronic  •  disease present   Co-claiming of GP consultation items   •  (i.e. 3, 4, 23, 24 etc) with CDM items  721, 723 or 732 is not permitted for the  same patient on the same day.   721/723 minimum claim period –   •  12 months   729-732 minimum claim period –   •  3 months-$82.10 (Benefit 75% = $59.20) ",
+    "table_title": "Drug and alcohol items-Chronic disease care plans",
+    "page": 34,
+    "table_index": 43
+  },
+  {
+    "Item": "10997",
+    "Name":"Service to patient with GPMP/TCA by a PN/AHW/AHP",
+    "Cost":"$13.65",
+    "Description / recommended frequency": "Not more than 5, per patient, per year-$13.65 (Benefit 100%)",
+    "table_title": "Drug and alcohol items-Chronic disease care plans",
+    "page": 34,
+    "table_index": 43
+  },
+   {
+    "Item": "2700",
+    "Name": "Consultation for the completion of GP MH treatment plan 20mins but <40 mins",
+    "Cost":"$81.70",
+    "Description / recommended frequency": "GPMP/TCA can only be utilised in  •  conjunction with MHTPs where there is  an eligible comorbid condition.   May claim separate consultation on the  •  same day only if other condition must  be treated immediately -$81.70 (Benefit 75% = $61.30)",   
+    "table_title": "Drug and alcohol items-GP mental health treatment items",
+    "page": 34,
+    "table_index": 43
+  },
+  {
+    "Item": "2701",
+    "Name":"Consultation to complete GP MH treatment plan of at least 40 mins",
+    "Cost":"$120.25",
+    "Description / recommended frequency": "GPMP/TCA can only be utilised in  •  conjunction with MHTPs where there is  an eligible comorbid condition.   May claim separate consultation on the  •  same day only if other condition must  be treated immediately-$120.25 (Benefit 75% = $90.20)",
+    "table_title": "Drug and alcohol items-GP mental health treatment items",
+    "page": 34,
+    "table_index": 43
+  },
+  {
+    "Item": "2712",
+    "Name" :"Review GP MH treatment plan ",
+    "Cost":"$81.70",
+    "Description / recommended frequency":"Should occur 4 weeks to 6mths after  •  completion of GPMHTP  Minimum 3 months between reviews.  Should not require more than two  reviews in 12 months. Following up  with ‘Consultations”-$81.70(Benefit 75%= $61.30)-Telehealth Item:92126 Cost:$78.55",
+    "table_title": "Drug and alcohol items-GP mental health treatment items",
+    "page": 34,
+    "table_index": 43
+  },
+  {
+    "Item": "2713",
+    "Name": "GP Mental Health Treatment consultation≥20 min",
+    "Cost":"$81.70",
+    "Description / recommended frequency": "For extended consultation, taking history,  providing treatment/advice/referral   Unlimited claims per year-$81.70(Benefit 100%) Item:92127 cost:$78.55",
+    "table_title": "Drug and alcohol items-GP mental health treatment items",
+    "page": 34,
+    "table_index": 43
+  },
+  {
+    "Item": "2715",
+    "Name": "GP MHTP consultation by GP with MH skills training 20mins but <40 mins",
+    "Cost":"$103.70",
+    "Description / recommended frequency": "Item:2715-$103.70 (Benefit 75% =$77.80) • Item :2715 and Item:2717 can be claimed by GPs who have completed MH training Mental Health Item: 2715 Skills Training accreditation",
+    "table_title": "Drug and alcohol items-GP mental health treatment items",
+    "page": 34,
+    "table_index": 43
+  },
+  {
+    "Item": "2717",
+    "Name": "GP MHTP consultation by GP with MH skills training at least 40 mins",
+    "Cost":"$152.80",
+    "Description / recommended frequency": "Item:2717-$152.80(Benefit 75% =$114.60)",
+    "table_title": "Drug and alcohol items-GP mental health treatment items",
+    "page": 34,
+    "table_index": 43
+  },
+  {
+    "Item": "2721",
+    "Name": "GP providing focused psychological strategies 30mins and <40mins",
+    "Cost":"$105.65",
+    "Description / recommended frequency": "Item:2721-$105.65 (Benefit 100%) Medical practitioner must be registered with Medicare as meeting credentialing requirements (FPS training)",
+    "table_title": "Drug and alcohol items-GP mental health treatment items",
+    "page": 34,
+    "table_index": 43
+  }
+ ]

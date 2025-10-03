@@ -1,0 +1,20 @@
+[
+  {
+    "Item": "243",
+    "Name": "Lead and coordinate a case  conference for a patient with  Cancer",
+    "Cost": "$63.15",
+    "Description / recommended frequency": "Attendance by a medical practitioner, as a member of a  case conference team, to lead and coordinate a  multidisciplinary case conference on a patient with  cancer to develop a multidisciplinary treatment plan, if  the case conference is of at least 10 minutes, with a  multidisciplinary team of at least 3 other medical  practitioners from different areas of medical practice  (which may include general practice), and, in addition,  allied health providers.",
+    "table_title": "GP multidisciplinary case conference",
+    "page": 54,
+    "table_index": 54
+  },
+  {
+    "Item": "244",
+    "Name": "Lead and coordinate a case  conference for a patient with  Cancer",
+    "Cost": "$29.45",
+    "Description / recommended frequency": "Attendance by a medical practitioner, as a member of a  case conference team, to participate in a  multidisciplinary case conference on a patient with  cancer to develop a multidisciplinary treatment plan, if the  case conference is of at least 10 minutes, with a  multidisciplinary team of at least 4 medical practitioners  from different areas of medical practice (which may  include general practice), and, in addition, allied health  providers.",
+    "table_title": "GP multidisciplinary case conference",
+    "page": 54,
+    "table_index": 54
+  }
+]

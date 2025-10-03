@@ -1,0 +1,56 @@
+[
+  {
+    "Item": "235",
+    "Name": "Standard Organise and  coordinate a case conference",
+    "Cost": "$64.50",
+    "Description / recommended frequency": "Attendance by a medical practitioner, as a member of a  multidisciplinary case conference team, to organise and  coordinate: (a) a community case conference; or (b) a  multidisciplinary case conference in a residential aged  care facility; or (c) a multidisciplinary discharge case  conference; if the conference lasts for at least 15  minutes, but for less than 20 minutes (other than a  service associated with a service to which items 721 to  732 or items 229 to 233 apply).",
+    "table_title": "GP multidisciplinary case conference",
+    "page": 53,
+    "table_index": 53
+  },
+  {
+    "Item": "236",
+    "Name": "Long Organise and coordinate  a case conference",
+    "Cost": "$110.25",
+    "Description / recommended frequency": "Attendance by a medical practitioner, as a member of a  multidisciplinary case conference team, to organise and  coordinate:(a) a community case conference; or (b) a  multidisciplinary case conference in a residential aged  care facility; or (c) a multidisciplinary discharge case  conference; if the conference lasts for at least 20  minutes, but for less than 40 minutes (other than a  service associated with a service to which items 721 to  732 or items 229 to 233 apply).",
+    "table_title": "GP multidisciplinary case conference",
+    "page": 53,
+    "table_index": 53
+  },
+  {
+    "Item": "237",
+    "Name": "Prolonged Organise and  coordinate a case conference",
+    "Cost": "$183.70",
+    "Description / recommended frequency": "Attendance by a medical practitioner, as a member of a  multidisciplinary case conference team, to organise and  coordinate: (a) a community case conference; or (b) a  multidisciplinary case conference in a residential aged  care facility; or (c) a multidisciplinary discharge case  conference; if the conference lasts for at least 40  minutes (other than a service associated with a service  to which items 721 to 732 or items 229 to 233 apply).",
+    "table_title": "GP multidisciplinary case conference",
+    "page": 53,
+    "table_index": 53
+  },
+  {
+    "Item": "238",
+    "Name": "Standard Participate in a case  conference",
+    "Cost": "$47.35",
+    "Description / recommended frequency": "Attendance by a medical practitioner, as a member of a  multidisciplinary case conference team, to participate in:  (a) a community case conference; or (b) a  multidisciplinary case conference in a residential aged  care facility; or (c) a multidisciplinary discharge case  conference; if the conference lasts for at least 15  minutes, but for less than 20 minutes (other than a  service associated with a service to which items 721 to  732 or items 229 to 233 apply).",
+    "table_title": "GP multidisciplinary case conference",
+    "page": 53,
+    "table_index": 53
+  },
+  {
+    "Item": "239",
+    "Name": "Long Participate in a case  conference",
+    "Cost": "$81.15",
+    "Description / recommended frequency": "Attendance by a medical practitioner, as a member of a  multidisciplinary case conference team, to participate in:  (a) a community case conference; or (b) a  multidisciplinary case conference in a residential aged  care facility; or (c) a multidisciplinary discharge case  conference; if the conference lasts for at least 20  minutes, but for less than 40 minutes  (other  than  a  service  associated  with  a  service  to  which items 721  to 732 or items 229 to 233 apply).",
+    "table_title": "GP multidisciplinary case conference",
+    "page": 53,
+    "table_index": 53
+  },
+  {
+    "Item": "240",
+    "Name": "Prolonged Participate in a  case conference",
+    "Cost": "$135.05",
+    "Description / recommended frequency": "Attendance by a medical practitioner, as a member of a  multidisciplinary case conference team, to participate in:  (a) a community case conference; or (b) a  multidisciplinary case conference in a residential aged  care facility; or (c) a multidisciplinary discharge case  conference; if the conference lasts for at least 40  minutes (other than a service associated with a service  to which items 721 to 732 or items 229 to 233 apply).",
+    "table_title": "GP multidisciplinary case conference",
+    "page": 53,
+    "table_index": 53
+  }
+]

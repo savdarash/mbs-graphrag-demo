@@ -1,0 +1,42 @@
+[
+  {
+    "Item": "701",
+    "Name": "Brief Health Assessment  <30mins",
+    "Description / recommended frequency": "Professional attendance by a general practitioner to  perform:   Collection of relevant information, including taking a  •  patient history and A basic physical examination  initiating interventions and referrals as indicated and   •  providing the patient with preventive health care  •  advice and information.",
+    "table_title": "Health assessment item numbers",
+    "page": 31,
+    "table_index": 39
+  },
+  {
+    "Item": "703",
+    "Name": "Standard Health  Assessment   30-44 minutes",
+    "Description / recommended frequency": "Professional attendance by a general practitioner to perform:   Detailed information collection, including taking a patient history  •  and an extensive physical examination   initiating interventions and referrals as indicated and   •  Providing a preventive health care strategy for the patient.  •",
+    "table_title": "Health assessment item numbers",
+    "page": 31,
+    "table_index": 39
+  },
+  {
+    "Item": "705",
+    "Name": "Long Health  Assessment   45-59 minutes",
+    "Description / recommended frequency": "Professional attendance by a general practitioner to perform:  Comprehensive information collection, including taking a patient history  •  An extensive examination of the patient's medical condition physical  •  function   Initiating interventions and referrals as indicated; and providing a  •  basic preventive health care management plan for the patient.",
+    "table_title": "Health assessment item numbers",
+    "page": 31,
+    "table_index": 39
+  },
+  {
+    "Item": "707",
+    "Name": "Prolonged Health Assessment  Lasting at least 60 minutes",
+    "Description / recommended frequency": "Professional attendance by a general practitioner to perform:   Comprehensive information collection, including taking a  •  patient history   Extensive examination of the patient's medical condition, and physical,  •  psychological,   social function and Initiating interventions and referrals as indicated   •  Providing a comprehensive preventive health care management plan  •  for the patient.",
+    "table_title": "Health assessment item numbers",
+    "page": 31,
+    "table_index": 39
+  },
+  {
+    "Item": "715",
+    "Name": "Aboriginal and Torres Strait  Islander Peoples Health  Assessment  No designated time / complexity  requirements",
+    "Description / recommended frequency": "Professional attendance by a general practitioner at consulting rooms or in  another place other than a hospital or residential aged care facility to  perform:  For children aged 0-14 years old.   •  Adults between 15-54 years of age   •  Older people over 55 years  •    Must include the following:  Information collection, including taking a patient history and  •  undertaking examinations and investigations as required  Making an overall assessment of the patient;   •  Recommending appropriate interventions;    •  Providing advice and information to the patient; and  •  Keeping a record of the health assessment, and offering the patient,  •  and/or patient's carer, a written report about the health assessment  with recommendations about matters covered by the health  assessment; and  Offering the patient's carer (if any, and if the general practitioner  •  considers it appropriate and the patient agrees) a copy of the report  or extracts of the report relevant to the carer.",
+    "table_title": "Health assessment item numbers",
+    "page": 31,
+    "table_index": 39
+  }
+]

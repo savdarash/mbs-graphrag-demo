@@ -1,0 +1,38 @@
+[
+  {
+    "Item": "3",
+    "Name":"Consultation (Level A)",
+    "Cost" : "$19.60",
+    "Description / recommended frequency": "Brief",
+    "table_title": "Drug and alcohol items - General consultation items",
+    "page": 33,
+    "table_index": 42
+  },
+  {
+    "Item": "23",
+    "Name":"Consultation (Level B)",
+    "Description / recommended frequency": "Standard <20 mins",
+    "Cost" : "$42.85",
+    "table_title": "Drug and alcohol items - General consultation items",
+    "page": 33,
+    "table_index": 42
+  },
+  {
+    "Item": "36",
+    "Name":"Consultation (Level C)",
+    "Description / recommended frequency": "Long ≥20 mins",
+    "Cost" : "$82.90",
+    "table_title":"Drug and alcohol items - General consultation items",
+    "page": 33,
+    "table_index": 42
+  },
+  {
+    "Item": "44",
+    "Name":"Consultation (Level D)",
+    "Description / recommended frequency": "Prolonged ≥40 mins",
+    "Cost" : "$118.00",
+    "table_title": "Drug and alcohol items - General consultation items",
+    "page": 33,
+    "table_index": 42
+  }
+]

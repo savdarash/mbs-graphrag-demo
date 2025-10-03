@@ -1,0 +1,20 @@
+[
+  {
+    "Item": "245",
+    "Name": "Domiciliary Medication  Management Review (DMMR)",
+    "Cost": "$141.10",
+    "Description / recommended frequency": "Participation by a medical practitioner in a Domiciliary  Medication Management Review (DMMR) for a patient  living in a community setting, in which the medical  practitioner, with the patient’s consent: (a) assesses the  patient as: (i) having a chronic medical condition or a  complex medication regimen; and (ii) not having their  therapeutic goals met; and (b) following that assessment:  (i) refers the patient to a community pharmacy or an  accredited pharmacist for the DMMR; and (ii) provides  relevant clinical information required for the DMMR; and  (c) discusses with the reviewing pharmacist the results of  the DMMR including suggested medication management  strategies; and (d) develops a written medication  management plan following discussion with the patient;  and (e) provides the written medication management  plan to a community pharmacy chosen by the patient For  any particular patient—this item or item 900 is applicable  not more than once in each 12 month period, except if  there has been a significant change in the patient’s  condition or medication regimen requiring a new DMMR.",
+    "table_title": "Medication management review",
+    "page": 54,
+    "table_index": 55
+  },
+  {
+    "Item": "249",
+    "Name": "Residential Medication  Management Review (RMMR)",
+    "Cost": "$96.60",
+    "Description / recommended frequency": "Participation by a medical practitioner in a residential  medication management review (RMMR) for a patient  who is a permanent resident of a residential aged care  facility - other than an RMMR for a resident in relation to  whom, in the preceding 12 months, this item or item 903  has applied, unless there has been a significant change  in the resident’s medical condition or medication  management plan requiring a new RMMR.",
+    "table_title": "Medication management review",
+    "page": 54,
+    "table_index": 55
+  }
+]

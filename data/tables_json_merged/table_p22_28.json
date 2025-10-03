@@ -1,0 +1,20 @@
+[
+  {
+    "Item": "900",
+    "Name": "Domiciliary Medication  Management Review  (DMMR)",
+    "Cost": "$176.40",
+    "Description / recommended frequency": "Intended to maximise an individual patient's benefit from their  medication regimen, and prevent medication-related problems  through a team approach, once every 12 months except if  there has been a significant change in the patient’s condition  or medication regimen requiring a new DMMR.",
+    "table_title": "Medication management",
+    "page": 22,
+    "table_index": 28
+  },
+  {
+    "Item": "903",
+    "Name": "Residential Medication  Management Review  (RMMR)",
+    "Cost": "$120.80",
+    "Description / recommended frequency": "For permanent residents of residential aged care facilities who  are at risk of medication related misadventure. Performed in  collaboration with the resident’s pharmacist. Once every 12  months.",
+    "table_title": "Medication management",
+    "page": 22,
+    "table_index": 28
+  }
+]

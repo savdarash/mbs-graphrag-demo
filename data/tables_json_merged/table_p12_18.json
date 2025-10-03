@@ -1,0 +1,146 @@
+[
+  {
+    "Item": "91790",
+    "Name": "Short Consultation video",
+    "Cost": "$19.60",
+    "Description / recommended frequency": "Telehealth attendance by a general practitioner requiring a short  patient history and limited management.  Must have an established  clinical relationship with patient.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 12,
+    "table_index": 18
+  },
+  {
+    "Item": "91800",
+    "Name": "Standard Consultation  video",
+    "Cost": "$42.85",
+    "Description / recommended frequency": "Telehealth attendance by general practitioner lasting less than 20 mins.  Must have an established clinical relationship with patient.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 12,
+    "table_index": 18
+  },
+  {
+    "Item": "91801",
+    "Name": "Long Consultation  video",
+    "Cost": "$82.90",
+    "Description / recommended frequency": "Telehealth attendance by general practitioner lasting longer than 20  mins. Must have an established clinical relationship with patient.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 12,
+    "table_index": 18
+  },
+  {
+    "Item": "91802",
+    "Name": "Extended video  consultation",
+    "Cost": "$122.15",
+    "Description / recommended frequency": "Telehealth attendance by a general practitioner lasting at least 40  minutes. Must have an established clinical relationship with patient.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 12,
+    "table_index": 18
+  },
+  {
+    "Item": "91920",
+    "Name": "Video attendance by a  general practitioner,  lasting at least 60  minutes",
+    "Cost": "$197.90",
+    "Description / recommended frequency": "Telehealth attendance by a general practitioner to a patient registered  under MyMedicare with the billing practice, lasting at least 60 minutes  and includes any of the following that are clinically relevant: short  patient history, investigations, implementing a management plan and  appropriate preventative health.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 12,
+    "table_index": 18
+  },
+  {
+    "Item": "91890",
+    "Name": "Short Consultation  Telephone",
+    "Cost": "$19.60",
+    "Description / recommended frequency": "Phone attendance by a general practitioner lasting less than 6  minutes requiring a short patient history and if required limited  management. Must have an established clinical relationship.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 12,
+    "table_index": 18
+  },
+  {
+    "Item": "91891",
+    "Name": "Standard Consultation  Telephone ≥ 6 minutes",
+    "Cost": "$42.85",
+    "Description / recommended frequency": "Phone attendance lasting at least 6 minutes and includes any of the  following that are clinically relevant: short patient history,  investigations, implementing a management plan and appropriate  preventative health.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 12,
+    "table_index": 18
+  },
+  {
+    "Item": "91900",
+    "Name": "Long Consultation  Telephone  *Must be enrolled with  MyMedicare",
+    "Cost": "$82.90",
+    "Description / recommended frequency": "Phone attendance by a general practitioner to a patient registered  under MyMedicare with the billing practice, lasting at least 20  minutes and includes any of the following that are clinically relevant:  short patient history, investigations, implementing a management  plan and appropriate preventative health.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 12,
+    "table_index": 18
+  },
+  {
+    "Item": "91910",
+    "Name": "Extended Telephone  consultation  *Must be enrolled with  MyMedicare",
+    "Cost": "$122.15",
+    "Description / recommended frequency": "Phone attendance by a general practitioner to a patient registered  under MyMedicare with the billing practice, lasting at least 40  minutes and includes any of the following that are clinically relevant:  short patient history, investigations, implementing a management  plan and appropriate preventative health.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 12,
+    "table_index": 18
+  },
+  {
+    "Item": "92004",
+    "Name": "Health Assessment for  Aboriginal and or  Torres Strait Islander  people via  videoconference",
+    "Cost": "$241.85",
+    "Description / recommended frequency": "92004 is the videoconference equivalent of existing face to face item  715.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 12,
+    "table_index": 18
+  },
+  {
+    "Item": "92024",
+    "Name": "Preparation of GP  Management Plan via  videoconference",
+    "Cost": "$164.35",
+    "Description / recommended frequency": "92024 is the videoconference equivalent of existing face to face item  721.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 12,
+    "table_index": 18
+  },
+  {
+    "Item": "92025",
+    "Name": "Coordination of Team  Care Arrangement via  videoconference",
+    "Cost": "$130.25",
+    "Description / recommended frequency": "92025 is the videoconference equivalent of existing face to face item  721.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 12,
+    "table_index": 18
+  },
+  {
+    "Item": "92026",
+    "Name": "Care Plan via  videoconference",
+    "Cost": "$80.20",
+    "Description / recommended frequency": "Contribution to a Care Plan or to a review of Care Plan prepared by  another provider or a review prepared by another provider. 92026 is  the videoconference equivalent of existing face to face item 729.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 12,
+    "table_index": 18
+  },
+  {
+    "Item": "92027",
+    "Name": "Care Plan for RACF  patient via  videoconference",
+    "Cost": "$80.40",
+    "Description / recommended frequency": "Contribution to a Care Plan or to a review of Care plan for a patient  being discharged from hospital or in a residential aged care facility.  Service must be performed by pts usual GP. 92026 is the  videoconference equivalent of existing face to face item 731.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 12,
+    "table_index": 18
+  },
+  {
+    "Item": "92028",
+    "Name": "Review or coordinate a  review of GPMP or TCA  via videoconference",
+    "Cost": "$82.10",
+    "Description / recommended frequency": "Attendance by the GP to review or coordinate a review of GPMP or  TCA Must be performed by the patient’s usual GP.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 12,
+    "table_index": 18
+  },
+  {
+    "Item": "92142",
+    "Name": "Management Plan for  patient with a disability  <13 yrs via  videoconference",
+    "Cost": "$153.25",
+    "Description / recommended frequency": "Assessment, diagnosis and preparation of treatment and  management plan, applicable only once. 92142 is the equivalent  existing face to face item 139.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 12,
+    "table_index": 18
+  }
+]

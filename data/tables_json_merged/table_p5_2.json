@@ -1,0 +1,47 @@
+[
+  {
+    "Item": "5000",
+    "Name": "Level A - short",
+    "Cost": "$33.00",
+    "Description / recommended frequency": "Professional attendance by a general practitioner, before  8am, after 8pm on any day. After 1pm Saturday, all day  Sunday and Public Holidays.",
+    "table_title": "After hours item numbers",
+    "page": 5,
+    "table_index": 2
+  },
+  {
+    "Item": "5020",
+    "Name": "Level B - >6min and <20min",
+    "Cost": "$55.80",
+    "Description / recommended frequency": "Professional attendance by a general practitioner, before  8am, after 8pm on any day. After 1pm Saturday, all day  Sunday and Public Holidays.",
+    "table_title": "After hours item numbers",
+    "page": 5,
+    "table_index": 2
+  },
+  {
+    "Item": "5040",
+    "Name": "Level C - >20mins and <40mins  $95.70",
+    "Cost": "$95.70",
+    "Description / recommended frequency": "Professional attendance by a general practitioner, before  8am, after 8pm on any day. After 1pm Saturday, all day  Sunday and Public Holidays.",
+    "table_title": "After hours item numbers",
+    "page": 5,
+    "table_index": 2
+  },
+  {
+    "Item": "5060",
+    "Name": "Level D - <40 and <60mins",
+    "Cost": "$134.20",
+    "Description / recommended frequency": "Professional attendance by a general practitioner, before  8am, after 8pm on any day. After 1pm Saturday, all day  Sunday and Public Holidays.",
+    "table_title": "After hours item numbers",
+    "page": 5,
+    "table_index": 2
+  },
+  {
+    "Item": "5071",
+    "Name": "Level E- >60mins",
+    "Cost": "$227.95",
+    "Description / recommended frequency": "Professional attendance by a general practitioner, before  8am, after 8pm on any day. After 1pm Saturday, all day  Sunday and Public Holidays.",
+    "table_title": "After hours item numbers",
+    "page": 5,
+    "table_index": 2
+  }
+]

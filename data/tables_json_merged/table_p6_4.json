@@ -1,0 +1,65 @@
+[
+  {
+    "Item": "90001",
+    "Name": "Flag fall for call out to RACH",
+    "Benefit": "$62.65",
+    "Description / recommended frequency": "Call out fee for the first patient attended during one  attendance by a general practitioner at one residential aged  care facility on one occasion.",
+    "table_title": "Residential aged care home item numbers",
+    "page": 6,
+    "table_index": 4
+  },
+  {
+    "Item": "90005",
+    "Name": "Flag fall for administering or  Covid-19 vaccines at RACH",
+    "Benefit": "$127.30",
+    "Description / recommended frequency": "A flag fall service to which item 93644, 93645, 93646, 93647,  93653, 93654, 93655, 93656, 93660 or 93661",
+    "table_title": "Residential aged care home item numbers",
+    "page": 6,
+    "table_index": 4
+  },
+  {
+    "Item": "90020",
+    "Name": "Level A - short",
+    "Benefit": "$19.60",
+    "Description / recommended frequency": "Professional attendance at a residential aged care facility  lasting <6 minutes.",
+    "table_title": "Residential aged care home item numbers",
+    "page": 6,
+    "table_index": 4
+  },
+  {
+    "Item": "90035",
+    "Name": "Level B - >6min and <20min",
+    "Cost": "$42.85",
+    "Description / recommended frequency": "Professional attendance at a residential aged care facility  lasting at least 6 minutes and less than 20 minutes.",
+    "table_title": "Residential aged care home item numbers",
+    "page": 6,
+    "table_index": 4
+  },
+  {
+    "Item": "90043",
+    "Name": "Level C - >20mins and <40mins",
+    "Cost": "$82.90",
+    "Description / recommended frequency": "Professional attendance at a residential aged care facility  lasting at least 20 minutes and less than 40 minutes.",
+    "table_title": "Residential aged care home item numbers",
+    "page": 6,
+    "table_index": 4
+  },
+  {
+    "Item": "90051",
+    "Name": "Level D - <40 and <60mins",
+    "Cost": "$122.15",
+    "Description / recommended frequency": "Professional attendance at a residential aged care facility  lasting at least 40 minutes and less than 60 minutes.",
+    "table_title": "Residential aged care home item numbers",
+    "page": 6,
+    "table_index": 4
+  },
+  {
+    "Item": "90054",
+    "Name": "Level E - >60mins",
+    "Cost": "$197.90",
+    "Description / recommended frequency": "Professional attendance at a residential aged care facility  lasting at least 60 minutes.",
+    "table_title": "Residential aged care home item numbers",
+    "page": 6,
+    "table_index": 4
+  }
+]

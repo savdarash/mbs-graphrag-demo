@@ -1,0 +1,65 @@
+[
+  {
+    "Item"  : "31377",
+    "Name": "Clinically suspected Melanoma",
+    "Cost": "$106.20",
+    "Description / recommended frequency": "Nose/eyelid/eyebrow/ear/digit/genitalia <6mm",
+    "table_title": "Clinically suspected melanoma surgical item numbers",
+    "page": 9,
+    "table_index": 15
+  },
+  {
+    "Item": "31378",
+    "Name": "  Clinically suspected Melanoma",
+    "Cost": "$162.70",
+    "Description / recommended frequency": "Nose/eyelid/eyebrow/ear/digit/genitalia >6mm",
+    "table_title": "Clinically suspected melanoma surgical item numbers",
+    "page": 9,
+    "table_index": 15
+  },
+  {
+    "Item": "31379",
+    "Name": "Clinically suspected Melanoma",
+    "Cost": "$129.75",
+    "Description / recommended frequency": "Face/neck/scalp/nipple/distal lower and upper limb <14mm",
+    "table_title": "Clinically suspected melanoma surgical item numbers",
+    "page": 9,
+    "table_index": 15
+  },
+  {
+    "Item": "31380",
+    "Name": "Clinically suspected Melanoma",
+    "Cost": "$162.70",
+    "Description / recommended frequency": "Face/neck/scalp/nipple/distal lower and upper limb >14mm",
+    "table_title": "Clinically suspected melanoma surgical item numbers",
+    "page": 9,
+    "table_index": 15
+  },
+  {
+    "Item": "31381",
+    "Name": "Clinically suspected Melanoma",
+    "Cost": "$92.50",
+    "Description / recommended frequency": "Any other site <15mm",
+    "table_title": "Clinically suspected melanoma surgical item numbers",
+    "page": 9,
+    "table_index": 15
+  },
+  {
+    "Item": "31382",
+    "Name": "Clinically suspected Melanoma",
+    "Cost": "$121.60",
+    "Description / recommended frequency": "Any other site >15mm",
+    "table_title": "Clinically suspected melanoma surgical item numbers",
+    "page": 9,
+    "table_index": 15
+  },
+  {
+    "Item": "31383",
+    "Name": "Clinically suspected Melanoma",
+    "Cost": "$139.10",
+    "Description / recommended frequency": "Any other site >30mm",
+    "table_title": "Clinically suspected melanoma surgical item numbers",
+    "page": 9,
+    "table_index": 15
+  }
+]

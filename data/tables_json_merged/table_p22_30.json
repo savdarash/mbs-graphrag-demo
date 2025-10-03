@@ -1,0 +1,29 @@
+[
+  {
+    "Item": "2700",
+    "Name": "GP Mental Health Treatment  Plan",
+    "Cost": "$81.70",
+    "Description / recommended frequency": "Professional attendance by a general practitioner (including  a general practitioner who has not undertaken mental  health skills training) of at least 20 minutes but less than  40 minutes in duration for the preparation of a GP.",
+    "table_title": "Mental health numbers",
+    "page": 22,
+    "table_index": 30
+  },
+  {
+    "Item": "2701",
+    "Name": "GP Mental Health Treatment  Plan",
+    "Cost": "$120.25",
+    "Description / recommended frequency": "Professional attendance by a general practitioner (including  a general practitioner who has not undertaken mental  health skills training) of at least 40 minutes in duration for  the preparation of a GP mental health treatment plan for a  patient*.",
+    "table_title": "Mental health numbers",
+    "page": 22,
+    "table_index": 30
+  },
+  {
+    "Item": "2715",
+    "Name": "GP Mental Health Treatment  Plan",
+    "Cost": "$103.70",
+    "Description / recommended frequency": "Professional attendance by a general practitioner (including  a general practitioner who has undertaken mental health  skills training of at least 20 minutes but less than 40  minutes in duration for the preparation of a GP mental  health treatment plan for a patient*.",
+    "table_title": "Mental health numbers",
+    "page": 22,
+    "table_index": 30
+  }
+]

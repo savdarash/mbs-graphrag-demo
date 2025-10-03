@@ -1,0 +1,65 @@
+[
+  {
+    "Item": "3",
+    "Name": "Level A",
+    "Cost": "$19.60",
+    "Description / recommended frequency": "Short - see MBS for complexity of care requirements.",
+    "table_title": "Consultation item numbers",
+    "page": 5,
+    "table_index": 1
+  },
+  {
+    "Item": "23",
+    "Name": "Level B",
+    "Cost": "$42.85",
+    "Description / recommended frequency": "<6min - <20 min - see MBS for complexity of care  requirements.",
+    "table_title": "Consultation item numbers",
+    "page": 5,
+    "table_index": 1
+  },
+  {
+    "Item": "36",
+    "Name": "Level C",
+    "Cost": "$82.90",
+    "Description / recommended frequency": "≥20 min - see MBS for complexity of care requirements.",
+    "table_title": "Consultation item numbers",
+    "page": 5,
+    "table_index": 1
+  },
+  {
+    "Item": "44",
+    "Name": "Level D",
+    "Cost": "$118.00",
+    "Description / recommended frequency": "≥40 min - see MBS for complexity of care requirements.",
+    "table_title": "Consultation item numbers",
+    "page": 5,
+    "table_index": 1
+  },
+  {
+    "Item": "123",
+    "Name": "Level E",
+    "Cost": "$197.90",
+    "Description / recommended frequency": "≥60 min - see MBS for complexity of care requirements.",
+    "table_title": "Consultation item numbers",
+    "page": 5,
+    "table_index": 1
+  },
+  {
+    "Item": "160",
+    "Name": "Prolonged Consult",
+    "Cost": "$252.40",
+    "Description / recommended frequency": "Professional attendance by a general practitioner, for a period  of not less than 1 hour but less than 2 hours on a patient in  imminent danger of death.",
+    "table_title": "Consultation item numbers",
+    "page": 5,
+    "table_index": 1
+  },
+  {
+    "Item": "161",
+    "Name": "Prolonged Consult",
+    "Cost": "$420.55",
+    "Description / recommended frequency": "Professional attendance by a general practitioner, for a period  of not less than 2 hours but less than 3 hours on a patient in  imminent danger of death.",
+    "table_title": "Consultation item numbers",
+    "page": 5,
+    "table_index": 1
+  }
+]

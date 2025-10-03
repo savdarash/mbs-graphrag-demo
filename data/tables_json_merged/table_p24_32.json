@@ -1,0 +1,110 @@
+[
+  {
+    "Item": "90250",
+    "Name": "Eating Disorder Treatment  Plan",
+    "Cost": "$81.70",
+    "Description / recommended frequency": "Professional attendance by a general practitioner to  prepare an eating disorder treatment and management  plan, lasting at least 20 minutes but less than 40 minutes  where the practitioner has not successfully completed  mental health skills training.",
+    "table_title": "Eating disorder treatment plans",
+    "page": 24,
+    "table_index": 32
+  },
+  {
+    "Item": "92146",
+    "Name": "Eating Disorder Treatment  Plan - Telehealth",
+    "Cost": "$81.70",
+    "Description / recommended frequency": "",
+    "table_title": "Eating disorder treatment plans",
+    "page": 24,
+    "table_index": 32
+  },
+  {
+    "Item": "90251",
+    "Name": "Eating Disorder Treatment  Plan",
+    "Cost": "$120.25",
+    "Description / recommended frequency": "Professional attendance by a general practitioner to  prepare an eating disorder treatment and management  plan, lasting at least 40 minutes, where the practitioner  has not successfully completed mental health skills  training.",
+    "table_title": "Eating disorder treatment plans",
+    "page": 24,
+    "table_index": 32
+  },
+  {
+    "Item": "92147",
+    "Name": "Eating Disorder Treatment  Plan - Telehealth",
+    "Cost": "$120.25",
+    "Description / recommended frequency": "",
+    "table_title": "Eating disorder treatment plans",
+    "page": 24,
+    "table_index": 32
+  },
+  {
+    "Item": "90252",
+    "Name": "Eating Disorder Treatment  Plan",
+    "Cost": "$103.70",
+    "Description / recommended frequency": "Professional attendance by a general practitioner to  prepare an eating disorder treatment and management  plan, lasting at least 20 minutes but less than 40 minutes,  if the practitioner has successfully completed mental  health skills training.",
+    "table_title": "Eating disorder treatment plans",
+    "page": 24,
+    "table_index": 32
+  },
+  {
+    "Item": "92148",
+    "Name": "Eating Disorder Treatment  Plan - Telehealth",
+    "Cost": "$103.70",
+    "Description / recommended frequency": "",
+    "table_title": "Eating disorder treatment plans",
+    "page": 24,
+    "table_index": 32
+  },
+  {
+    "Item": "90253",
+    "Name": "Eating Disorder Treatment  Plan",
+    "Cost": "$152.80",
+    "Description / recommended frequency": "Professional attendance by a general practitioner to  prepare an eating disorder treatment and management  plan, lasting at least 40 minutes if the practitioner has  successfully completed mental health skills training.",
+    "table_title": "Eating disorder treatment plans",
+    "page": 24,
+    "table_index": 32
+  },
+  {
+    "Item": "92149",
+    "Name": "Eating Disorder Treatment  Plan - Telehealth",
+    "Cost": "$152.80",
+    "Description / recommended frequency": "",
+    "table_title": "Eating disorder treatment plans",
+    "page": 24,
+    "table_index": 32
+  },
+  {
+    "Item": "90264",
+    "Name": "Review of Eating Disorder  Treatment Plan",
+    "Cost": "$81.70",
+    "Description / recommended frequency": "Professional attendance by a general practitioner to review  an eating disorder treatment and management plan.",
+    "table_title": "Eating disorder treatment plans",
+    "page": 24,
+    "table_index": 32
+  },
+  {
+    "Item": "92170",
+    "Name": "Review of Eating Disorder  Treatment Plan-Telehealth",
+    "Cost": "$81.70",
+    "Description / recommended frequency": "Professional attendance by a general practitioner to review  an eating disorder treatment and management plan.",
+    "table_title": "Eating disorder treatment plans",
+    "page": 24,
+    "table_index": 32
+  },
+  {
+    "Item": "92176",
+    "Name": "Review of Eating Disorder  Treatment Plan-Telephone",
+    "Cost": "$81.70",
+    "Description / recommended frequency": "Professional attendance by a general practitioner to review  an eating disorder treatment and management plan.",
+    "table_title": "Eating disorder treatment plans",
+    "page": 24,
+    "table_index": 32
+  },
+  {
+    "Item": "723",
+    "Name": "Team Care Arrangement for  Mental Health",
+    "Cost": "$130.25",
+    "Description / recommended frequency": "Manage mental health conditions by coordinating the  development or review of TCAs. They apply for a patient  who is being treated under the Better Access initiative or  has an EDTMP.",
+    "table_title": "Eating disorder treatment plans",
+    "page": 24,
+    "table_index": 32
+  }
+]

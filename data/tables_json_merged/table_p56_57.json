@@ -1,0 +1,74 @@
+[
+  {
+    "Item": "272",
+    "Name": "Standard Consultation - GP  Mental Health Treatment Plan",
+    "Cost": "$65.35",
+    "Description / recommended frequency": "Professional attendance by a medical practitioner (who  has not undertaken mental health skills training) of at  least 20 minutes but less than 40 minutes in duration  for the preparation of a GP mental health treatment plan  for a patient.",
+    "table_title": "Mental health",
+    "page": 56,
+    "table_index": 57
+  },
+  {
+    "Item": "276",
+    "Name": "Long Consultation - GP  Mental Health Treatment Plan",
+    "Cost": "$96.20",
+    "Description / recommended frequency": "Professional attendance by a medical practitioner (who  has not undertaken mental health skills training) of at  least 40 minutes in duration for the preparation of a GP  mental health treatment plan for a patient.",
+    "table_title": "Mental health",
+    "page": 56,
+    "table_index": 57
+  },
+  {
+    "Item": "277",
+    "Name": "Review of GP Mental Health  Treatment Plan",
+    "Cost": "$65.35",
+    "Description / recommended frequency": "Professional attendance by a medical practitioner to  review a GP mental health treatment plan which he or  she, or an associated medical practitioner has  prepared, or to review a Psychiatrist Assessment and  Management Plan.",
+    "table_title": "Mental health",
+    "page": 56,
+    "table_index": 57
+  },
+  {
+    "Item": "279",
+    "Name": "Standard Consultation -  Mental Health Consultation",
+    "Cost": "$65.35",
+    "Description / recommended frequency": "Professional attendance by a medical practitioner in  relation to a mental disorder and of at least 20 minutes  in duration, involving taking relevant history and  identifying the presenting problem (to the extent not  previously recorded), providing treatment and advice  and, if appropriate, referral for other services or  treatments, and documenting the outcomes of the  consultation.",
+    "table_title": "Mental health",
+    "page": 56,
+    "table_index": 57
+  },
+  {
+    "Item": "281",
+    "Name": "Standard Consultation - GP  Mental Health Treatment Plan",
+    "Benefit": "$82.95",
+    "Description / recommended frequency": "Professional attendance by a medical practitioner (who  has undertaken mental health skills training) of at least  20 minutes but less than 40 minutes in duration for  the preparation of a GP mental health treatment plan for  a patient.",
+    "table_title": "Mental health",
+    "page": 56,
+    "table_index": 57
+  },
+  {
+    "Item": "282",
+    "Name": "Long Consultation - GP  Mental Health Treatment Plan",
+    "Cost": "$122.25",
+    "Description / recommended frequency": "Professional attendance by a medical practitioner (who  has undertaken mental health skills training) of at least  40 minutes in duration for the preparation of a GP  mental health treatment plan for a patient.",
+    "table_title": "Mental health",
+    "page": 56,
+    "table_index": 57
+  },
+  {
+    "Item": "283",
+    "Name": "Standard GP Focused  Psychological Strategies – In  Rooms",
+    "Cost": "$84.55",
+    "Description / recommended frequency": "Professional attendance at consulting rooms by a  medical practitioner, for providing focused psychological  strategies for assessed mental disorders by a medical  practitioner registered with the Chief Executive  Medicare as meeting the credentialing requirements for  provision of this service, and lasting at least 30  minutes, but less than 40 minutes.",
+    "table_title": "Mental health",
+    "page": 56,
+    "table_index": 57
+  },
+  {
+    "Item": "285",
+    "Name": "Standard GP Focused  Psychological Strategies –  Out of Rooms",
+    "Cost": "*see note",
+    "Description / recommended frequency": "* Professional attendance at a place other than  consulting rooms by a medical practitioner, for providing  focused psychological strategies for assessed mental  disorders by a medical practitioner registered with the  Chief Executive Medicare as meeting the credentialing  requirements for provision of this service, and lasting  at least 30 minutes, but less than 40 minutes. (See  MBS online for fee calculation).  The fee for item 283, plus $23.70 divided by the  number of patients seen, up to a maximum of sixpatients. For seven or more patients - the fee for item  283 plus $1.85 per patient.",
+    "table_title": "Mental health",
+    "page": 56,
+    "table_index": 57
+  }
+]

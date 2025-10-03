@@ -1,0 +1,47 @@
+[
+  {
+    "Item": "214",
+    "Name": "Brief Extended Consultation  Imminent danger of death",
+    "Cost": "$201.95",
+    "Description / recommended frequency": "Professional attendance by a medical practitioner for a  period of not less than 1 hour but less than 2 hours  (other than a service to which another item applies) on  a patient in imminent danger of death.",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Extended consultation",
+    "page": 52,
+    "table_index": 51
+  },
+  {
+    "Item": "215",
+    "Name": "Standard Extended  Consultation   Imminent danger of death",
+    "Cost": "$336.50",
+    "Description / recommended frequency": "Professional attendance by a medical practitioner for a  period of not less than 2 hours but less than 3 hours  (other than a service to which another item applies) on  a patient in imminent danger of death.",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Extended consultation",
+    "page": 52,
+    "table_index": 51
+  },
+  {
+    "Item": "218",
+    "Name": "Long Extended Consultation  Imminent danger of death",
+    "Cost": "$470.80",
+    "Description / recommended frequency": "Professional attendance by a medical practitioner for a  period of not less than 3 hours but less than 4 hours  (other  than a service to which another item applies)  on a patient in imminent danger of death.",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Extended consultation",
+    "page": 52,
+    "table_index": 51
+  },
+  {
+    "Item": "219",
+    "Name": "Prolonged Extended  Consultation   Imminent danger of death",
+    "Cost": "$605.70",
+    "Description / recommended frequency": "Professional attendance by a medical practitioner for a  period of not less than 4 hours but less than 5 hours  (other  than a service to which another item applies)  on a patient in imminent danger of death.",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Extended consultation",
+    "page": 52,
+    "table_index": 51
+  },
+  {
+    "Item": "2 20",
+    "Name": "Extra Prolonged Extended  Consultation   Imminent danger of death",
+    "Cost": "$672.95",
+    "Description / recommended frequency": "Professional attendance by a medical practitioner for a  period of 5 hours or more (other than a service to which  another item applies) on a patient in imminent danger of  death.",
+    "table_title": "Non-VR GP (MDRAP and PEP or 19AB exemption) - MBS item numbers-Extended consultation",
+    "page": 52,
+    "table_index": 51
+  }
+]

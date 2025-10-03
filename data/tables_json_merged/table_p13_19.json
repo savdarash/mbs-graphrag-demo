@@ -1,0 +1,92 @@
+[
+  {
+    "Item": "92136",
+    "Name": "Non-directive  pregnancy support  >20mins via  videoconference",
+    "Benefit": "$87.25",
+    "Description / recommended frequency": "92136 is the videoconference equivalent of existing face to face item  4001 GP required to meet credentialing requirements for this item.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 13,
+    "table_index": 19
+  },
+  {
+    "Item": "92138",
+    "Name": "Non-directive  pregnancy support  >20mins via telephone",
+    "Benefit": "$87.25",
+    "Description / recommended frequency": "92138 is the telehealth equivalent of existing face to face item 4001  GP required to meet credentialing requirements for this item.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 13,
+    "table_index": 19
+  },
+  {
+    "Item": "92731",
+    "Name": "Professional  attendance <5 minutes  for sexual or  reproductive health  check via telephone",
+    "Benefit": "$ 19.60",
+    "Description / recommended frequency": "Consultation for the provision of services related to blood borne virus,  sexual or reproductive health by a GP less than 5 minutes. Note  assisted reproductive technology and antenatal care are outside  these items.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 13,
+    "table_index": 19
+  },
+  {
+    "Item": "92715",
+    "Name": "Consultation <5  minutes for sexual or  reproductive health  check via  videoconference",
+    "Benefit": "$19.60",
+    "Description / recommended frequency": "Consultation for the provision of services related to blood borne virus,  sexual or reproductive health by a GP less than 5 minutes. Note  assisted reproductive technology and antenatal care are outside  these items.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 13,
+    "table_index": 19
+  },
+  {
+    "Item": "92734",
+    "Name": "Consultation 5-20  minutes for sexual or  reproductive health  check via telephone",
+    "Benefit": "$42.85",
+    "Description / recommended frequency": "Consultation for the provision of services related to blood borne virus,  sexual or reproductive health by a GP between 5-20 minutes. Note  assisted reproductive technology and antenatal care are outside  these items.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 13,
+    "table_index": 19
+  },
+  {
+    "Item": "92718",
+    "Name": "Consultation 5-20  minutes for sexual or  reproductive health  check via  videoconference",
+    "Benefit": "$ 42.85",
+    "Description / recommended frequency": "Consultation for the provision of services related to blood borne virus,  sexual or reproductive health by a GP between 5-20 minutes. Note  assisted reproductive technology and antenatal care are outside  these items.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 13,
+    "table_index": 19
+  },
+  {
+    "Item": "92737",
+    "Name": "Consultation   21-40 minutes for  sexual or reproductive  health check via  telephone",
+    "Benefit": "$82.90",
+    "Description / recommended frequency": "Consultation for the provision of services related to blood borne virus,  sexual or reproductive health by a GP between 20-40 minutes. Note  assisted reproductive technology and antenatal care are outside  these items.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 13,
+    "table_index": 19
+  },
+  {
+    "Item": "92721",
+    "Name": "Consultation 21-40  minutes for sexual or  reproductive health  check via  videoconference",
+    "Benefit": "$82.90",
+    "Description / recommended frequency": "Consultation for the provision of services related to blood borne virus,  sexual or reproductive health by a GP between 20-40 minutes. Note  assisted reproductive technology and antenatal care are outside  these items.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 13,
+    "table_index": 19
+  },
+  {
+    "Item": "92740",
+    "Name": "Consultation ≥40  minutes for sexual or  reproductive health  check via telephone",
+    "Benefit": "$122.15",
+    "Description / recommended frequency": "Consultation for the provision of services related to blood borne virus,  sexual or reproductive health by a GP for at least 40 minutes. Note  assisted reproductive technology and antenatal care are outside  these items.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 13,
+    "table_index": 19
+  },
+  {
+    "Item": "92724",
+    "Name": "Consultation ≥40  minutes for sexual or  reproductive health  check via  videoconference",
+    "Benefit": "$122.15",
+    "Description / recommended frequency": "Consultation for the provision of services related to blood borne virus,  sexual or reproductive health by a GP for at least 40 minutes. Note  assisted reproductive technology and antenatal care are outside  these items.",
+    "table_title": "Video consultation and telehealth services",
+    "page": 13,
+    "table_index": 19
+  }
+]

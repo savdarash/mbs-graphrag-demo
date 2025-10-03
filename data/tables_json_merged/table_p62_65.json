@@ -1,0 +1,29 @@
+[
+  {
+    "Item": "10955",
+    "Name": "Multidisciplinary  case conferencing  - at least 20 mins",
+    "Benefit": "$47.35",
+    "Description / recommended frequency": "Attendance by an eligible allied health practitioner, as a member of a  multidisciplinary case conference team, to participate in:  a)  a community case conference; or  b)  a multidisciplinary case conference in a residential aged care  facility;  if the conference lasts for at least 15 minutes, but for less than 20  minutes (other than a service associated with a service to which  another item in this Group applies).",
+    "table_title": "Nurse practitioner - MBS item numbers-Case conferences",
+    "page": 62,
+    "table_index": 65
+  },
+  {
+    "Item": "10957",
+    "Name": "Multidisciplinary  case conferencing  - 20-40 mins",
+    "Benefit": "$81.15",
+    "Description / recommended frequency": "Attendance by an eligible allied health practitioner, as a member of a  multidisciplinary case conference team, to participate in:  a)  a community case conference; or  b)  a multidisciplinary case conference in a residential aged care  facility;  if the conference lasts for at least 20 minutes, but for less than 40  minutes (other than a service associated with a service to which  another item in this Group applies).",
+    "table_title": "Nurse practitioner - MBS item numbers-Case conferences",
+    "page": 62,
+    "table_index": 65
+  },
+  {
+    "Item": "10959",
+    "Name": "Multidisciplinary  case conferencing  - at least 40 mins",
+    "Benefit": "$135",
+    "Description / recommended frequency": "Attendance by an eligible allied health practitioner, as a member of a  multidisciplinary case conference team, to participate in:  a)  a community case conference; or  b)  a multidisciplinary case conference in a residential aged care  facility;  if the conference lasts for at least 40 minutes (other than a service  associated with a service to which another item in this Group applies).",
+    "table_title": "Nurse practitioner - MBS item numbers-Case conferences",
+    "page": 62,
+    "table_index": 65
+  }
+]

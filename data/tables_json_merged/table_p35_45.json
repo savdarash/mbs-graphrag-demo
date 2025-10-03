@@ -1,0 +1,38 @@
+[
+  {
+    "Item": "4",
+    "Name":"Brief",
+    "Cost":"$47.05",
+    "Description / recommended frequency": "Fee for item 3 ($19.60), plus $30.00 divided by  the number of patients seen, up to a maximum of  six patients.   For seven or more patients - the fee for item 3  ($19.60) plus $2.40 per patient. See below",
+    "table_title": "Drug and alcohol items-Home/ Institution Visits - VR GP",
+    "page": 35,
+    "table_index": 45
+  },
+  {
+    "Item": "24",
+    "Name":"Standard<20 mins",
+    "Cost":"$68.60",
+    "Description / recommended frequency": "The fee for item 23 ($39.75), plus $28.85 divided  by the number of patients seen, See below.",
+    "table_title": "Drug and alcohol items-Home/ Institution Visits - VR GP",
+    "page": 35,
+    "table_index": 45
+  },
+  {
+    "Item": "37",
+    "Name":"Long ≥20 minutes ",
+    "Cost":"$105.80",
+    "Description / recommended frequency": "The fee for item 36 ($76.95), plus $28.85 divided  by the number of patients seen, See below.",
+    "table_title": "Drug and alcohol items-Home/ Institution Visits - VR GP",
+    "page": 35,
+    "table_index": 45
+  },
+  {
+    "Item": "47",
+    "Name":"Prolonged ≥40 minutes ",
+    "Cost":"$142.15",
+    "Description / recommended frequency": "The fee for item 44 ($113.30), plus $28.85   divided by the number of patients seen, See  below.",
+    "table_title": "Drug and alcohol items-Home/ Institution Visits - VR GP",
+    "page": 35,
+    "table_index": 45
+  }
+]
