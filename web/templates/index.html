@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MBS Billing Agent Demo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 2rem;
+      max-width: 800px;
+      margin: auto;
+      background: #f9f9f9;
+    }
+    h1, h2, h3 {
+      color: #333;
+    }
+    textarea {
+      width: 100%;
+      font-family: monospace;
+      font-size: 1rem;
+    }
+    button {
+      margin-top: 1rem;
+      padding: 0.5rem 1rem;
+      font-size: 1rem;
+    }
+    ul {
+      list-style: none;
+      padding-left: 0;
+    }
+    li {
+      margin-bottom: 1rem;
+      background: #fff;
+      padding: 1rem;
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    }
+    pre {
+      background: #eee;
+      padding: 1rem;
+      border-radius: 5px;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <h1>MBS Billing Agent</h1>
+
+  <form method="post" action="/match">
+    <textarea name="transcript" rows="8" cols="60" placeholder="Paste transcript here..." required></textarea><br>
+    <button type="submit">Analyze Transcript</button>
+  </form>
+
+  {% if summary %}
+    <h2>Summary</h2>
+    <p>{{ summary }}</p>
+  {% endif %}
+
+  {% if matches and matches|length > 0 %}
+    <h2>Matched Billing Items</h2>
+    <ul>
+      {% for m in matches %}
+        <li>
+          <strong>Item {{ m.get('item', m.get('id', 'N/A')) }}</strong><br>
+          {{ m.get('description', 'No description available') }}<br>
+          {% if m.get('confidence') is not none %}
+            <em>Confidence: {{ (m['confidence'] * 100) | round(1) }}%</em>
+          {% endif %}
+        </li>
+      {% endfor %}
+    </ul>
+  {% elif summary is not none %}
+    <h2>Matched Billing Items</h2>
+    <p>No items matched the transcript.</p>
+  {% endif %}
+
+  {% if log %}
+    <h3>Debug Log</h3>
+    <pre>{{ log }}</pre>
+  {% endif %}
+</body>
+</html>

@@ -1,23 +1,28 @@
-import re
-from google.ai.generativelanguage import tool
+# tools/summarize_tool.py
 
-@tool
-def summarize_transcript(transcript: str) -> dict:
-    """
-    Summarize transcript into structured fields: duration, keywords, summary.
-    """
-    # crude regex duration
-    dur = None
-    m = re.search(r'(\d+)\s*min', transcript.lower())
-    if m:
-        dur = int(m.group(1))
+import os
+from langchain_core.prompts import ChatPromptTemplate
+from langchain_openai import ChatOpenAI
 
-    # naive keyword pass (could be replaced w/ LLM)
-    keywords = []
-    for word in ["check-up", "fatigue", "sleep", "diabetes", "hypertension"]:
-        if word in transcript.lower():
-            keywords.append(word)
+def summarize_transcript(transcript_text: str) -> str:
+    if not os.getenv("OPENAI_API_KEY"):
+        raise RuntimeError("OPENAI_API_KEY not set")
 
-    summary = f"Summary (auto): {transcript[:200]}..."
+    summary_prompt = ChatPromptTemplate.from_template(
+        """You are a GP assistant tasked with summarizing a doctor-patient consultation.
 
-    return {"duration": dur, "keywords": keywords, "summary": summary}
+Return a 3–4 sentence summary highlighting:
+- what symptoms or concerns the patient described
+- what steps or treatments the doctor took
+- any other important medical details.
+
+Transcript:
+{transcript}
+"""
+    )
+
+    model = ChatOpenAI(model="gpt-3.5-turbo", temperature=0)
+    prompt_input = summary_prompt.invoke({"transcript": transcript_text})
+    response = model.invoke(prompt_input)
+
+    return response.content.strip()
