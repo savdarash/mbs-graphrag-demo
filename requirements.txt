@@ -7,3 +7,4 @@ openai
 langchain
 langchain-core
 langchain-openai
+tiktoken

@@ -10,7 +10,8 @@ from dotenv import load_dotenv
 # tools
 from tools.summarize_tool import summarize_transcript
 from tools.graph_tool import match_billing_items
-from tools.selector_tool import select_best_billing_item  # NEW IMPORT
+from tools.selector_tool import select_best_billing_item  # LLM reranker
+from tools.table_selector import select_relevant_tables   # Table selector (OpenAI)
 
 # load environment variables
 load_dotenv()
@@ -25,17 +26,16 @@ def index(request: Request):
     """Render the main page."""
     return templates.TemplateResponse(
         "index.html",
-        {"request": request, "summary": None, "matches": [], "log": ""}
+        {"request": request, "summary": None, "matches": [], "final_match": None, "log": ""}
     )
 
 
 @app.post("/match", response_class=HTMLResponse)
 async def match(request: Request, transcript: str = Form(...)):
     try:
-        # Step 1: Extract structured factors and summary from transcript
+        # Step 1: Extract structured summary + factors
         summary_res = summarize_transcript(transcript)
 
-        # Parse fields safely
         summary = summary_res.get("summary", "No summary available.")
         raw_factors = summary_res.get("raw_factors", "No factors extracted.")
         age = summary_res.get("age")
@@ -43,7 +43,7 @@ async def match(request: Request, transcript: str = Form(...)):
         after_hours = summary_res.get("after_hours")
         duration_str = summary_res.get("duration", "0")
 
-        # ✅ Step 1b: Safely handle duration whether it's int or str
+        # Step 2: Parse duration value safely
         try:
             if isinstance(duration_str, int):
                 duration_val = duration_str
@@ -55,13 +55,29 @@ async def match(request: Request, transcript: str = Form(...)):
         except Exception:
             duration_val = 0
 
-        # Step 2: Match billing items from Neo4j (with duration filtering)
-        neo4j_matches = match_billing_items(transcript, duration=duration_val, limit=5)
+        # ✅ Step 3: Select relevant table titles
+        selected_tables = select_relevant_tables(transcript)
+        print(f"🔍 Selected Tables: {selected_tables}")
 
-        # Step 3: Use LLM to select best item from filtered matches
+        # ✅ Step 4: Query Neo4j — filter by duration + selected table titles
+        neo4j_matches = match_billing_items(
+            transcript=transcript,
+            table_titles=selected_tables,
+            duration=duration_val,
+            top_k=5
+        )
+
+        # ✅ Step 5: LLM chooses the final item and returns formatted structure
         final_match = select_best_billing_item(summary_res, neo4j_matches)
 
-        # Step 4: Prepare debug log
+        # ✅ Step 6: Extract structured fields for final display
+        item_numbers = final_match.get("item_numbers") or final_match.get("item", "N/A")
+        description = final_match.get("short_description") or final_match.get("description", "N/A")
+        total_amount = final_match.get("total_amount", "N/A")
+        reasoning_bullets = final_match.get("reasoning", [])
+        not_included_items = final_match.get("not_included", [])
+
+        # ✅ Step 7: Build debug log for developer insight
         log = (
             f"Extracted Factors:\n"
             f"Age: {age}\n"
@@ -69,23 +85,36 @@ async def match(request: Request, transcript: str = Form(...)):
             f"Duration: {duration_val} minutes\n"
             f"After-hours: {after_hours}\n\n"
             f"Transcript length: {len(transcript)}\n"
-            f"Neo4j Matches: {neo4j_matches}\n\n"
-            f"Selected by AI: {final_match.get('item')} — {final_match.get('llm_reasoning', 'No reason returned.')}"
+            f"Selected Tables: {selected_tables}\n\n"
+            f"Top 5 Neo4j Matches:\n" +
+            "\n".join([
+                f"{i+1}. {m.get('item')} - {m.get('name')} "
+                f"(pg {m.get('page', 'N/A')}, conf={round(m.get('confidence',0)*100,1)}%)"
+                for i, m in enumerate(neo4j_matches)
+            ]) +
+            f"\n\nFinal Selected: {item_numbers} — {description}"
         )
         print(log)
 
-        # Step 5: Render response with only best match
+        # ✅ Step 8: Render template with full context
         return templates.TemplateResponse(
             "index.html",
             {
                 "request": request,
                 "summary": raw_factors,
-                "matches": [final_match],  # Only show selected one
+                "matches": neo4j_matches,  # show all top 5
+                "final_match": {
+                    "item_numbers": item_numbers,
+                    "description": description,
+                    "total_amount": total_amount,
+                    "reasoning": reasoning_bullets,
+                    "not_included": not_included_items
+                },
                 "log": log
             }
         )
 
-    except Exception as e:
+    except Exception:
         tb = traceback.format_exc()
         print(tb)
         return HTMLResponse(

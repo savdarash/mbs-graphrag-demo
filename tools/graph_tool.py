@@ -1,62 +1,74 @@
-# tools/graph_tool.py
+from utils.neo4j_utils import neo4j_query
+from utils.text_utils import cosine_similarity
+from typing import List, Dict, Optional
 
-from data.dataloader.Json_neo4j_updated import match_items
-
-def match_billing_items(transcript: str, duration: int | None = None, limit: int = 5) -> list[dict]:
+def match_billing_items(
+    transcript: str,
+    table_titles: List[Dict],
+    duration: Optional[int] = None,
+    top_k: int = 5
+) -> List[Dict]:
     """
-    Query Neo4j for MBS billing item matches.
-    Returns up to {limit} items and includes duration fields for LLM reasoning.
+    Match billing items based on selected tables, transcript similarity, and optional duration.
     """
-    try:
-        results = match_items(transcript, limit=limit)
 
-        # If no results at all
-        if not results:
-            return [{
-                "item": "N/A",
-                "name": "No items matched",
-                "description": "No MBS items matched this transcript.",
-                "price": "N/A",
-                "confidence": 0.0,
-                "min_duration": None,
-                "max_duration": None,
-                "table_title": "N/A"
-            }]
+    # ✅ Extract just the title strings from the table list
+    normalized_titles = [t["title"].strip().lower() for t in table_titles if "title" in t]
+    print(f"🔍 Normalized table titles: {normalized_titles}")
 
-        all_results = []
-        for r in results:
-            min_d = r.get("min_duration") or r.get("min_dur")
-            max_d = r.get("max_duration") or r.get("max_dur")
+    # ✅ Step 1: Query from Neo4j only items in the selected tables
+    query = """
+    MATCH (i:Item)
+    WHERE toLower(i.source_table_title) IN $tables
+    RETURN 
+        i.id AS item,
+        i.name AS name,
+        i.description AS description,
+        i.price AS price,
+        i.min_duration AS min_duration,
+        i.max_duration AS max_duration,
+        i.source_table_title AS table_title
+    """
 
-            try:
-                min_d = int(min_d) if min_d is not None else None
-                max_d = int(max_d) if max_d is not None else None
-            except ValueError:
-                min_d, max_d = None, None
+    records = neo4j_query(query, {"tables": normalized_titles})
+    print(f"✅ Retrieved {len(records)} items from Neo4j for tables: {normalized_titles}")
 
-            all_results.append({
-                "item": r.get("item") or r.get("id") or "N/A",
-                "name": r.get("name", "Unknown item"),
-                "description": r.get("description", "No description available"),
-                "price": r.get("price", "N/A"),
-                "confidence": r.get("confidence") or r.get("score", 0.0),
-                "min_duration": min_d,
-                "max_duration": max_d,
-                "table_title": r.get("table_title", "N/A")
-            })
+    if not records:
+        print("⚠️ No items found in Neo4j for these tables.")
+        return []
 
-        # Return all results (no pre-filtering)
-        return all_results
+    # ✅ Step 2: Rank by cosine similarity
+    ranked = sorted(
+        records,
+        key=lambda r: cosine_similarity(transcript, r.get("description", "")),
+        reverse=True,
+    )
 
-    except Exception as e:
-        # Catch any runtime error cleanly
-        return [{
-            "item": "error",
-            "name": "Error",
-            "description": f"Graph query failed: {str(e)}",
-            "price": "N/A",
-            "confidence": 0.0,
-            "min_duration": None,
-            "max_duration": None,
-            "table_title": "N/A"
-        }]
+    # ✅ Step 3: Duration filter
+    def duration_ok(item):
+        try:
+            min_d = int(item.get("min_duration")) if item.get("min_duration") else None
+            max_d = int(item.get("max_duration")) if item.get("max_duration") else None
+        except ValueError:
+            return True
+
+        if duration is None:
+            return True
+        if min_d is not None and duration < min_d:
+            return False
+        if max_d is not None and duration > max_d:
+            return False
+        return True
+
+    filtered = [item for item in ranked if duration_ok(item)]
+
+    # ✅ Step 4: Select top K
+    top_items = filtered[:top_k]
+
+    # ✅ Step 5: Add confidence + log for debugging
+    for i, item in enumerate(top_items):
+        conf = cosine_similarity(transcript, item.get("description", ""))
+        item["confidence"] = conf
+        print(f"#{i+1}: {item['item']} ({item['table_title']}) — confidence: {conf:.4f}")
+
+    return top_items

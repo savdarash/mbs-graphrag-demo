@@ -4,6 +4,12 @@ from typing import List, Dict
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_openai import ChatOpenAI
 
+from langchain_openai import ChatOpenAI
+from dotenv import load_dotenv
+import os
+
+load_dotenv()
+
 model = ChatOpenAI(model="gpt-4", temperature=0.3)
 
 def select_best_billing_item(factors: dict, matches: List[Dict]) -> dict:
